@@ -1,0 +1,127 @@
+{
+ "IMG_2389.MOV": {
+  "silencios": [
+   [
+    0.0,
+    0.86
+   ],
+   [
+    5.71,
+    6.33
+   ]
+  ],
+  "sons_sem_palavra": []
+ },
+ "IMG_2398.MOV": {
+  "silencios": [
+   [
+    0.0,
+    0.94
+   ],
+   [
+    3.24,
+    3.56
+   ],
+   [
+    6.9,
+    7.21
+   ],
+   [
+    8.16,
+    8.49
+   ]
+  ],
+  "sons_sem_palavra": []
+ },
+ "IMG_2399.MOV": {
+  "silencios": [
+   [
+    0.0,
+    0.39
+   ],
+   [
+    4.26,
+    4.73
+   ]
+  ],
+  "sons_sem_palavra": []
+ },
+ "IMG_2400.MOV": {
+  "silencios": [
+   [
+    0.0,
+    0.53
+   ],
+   [
+    5.02,
+    5.87
+   ]
+  ],
+  "sons_sem_palavra": []
+ },
+ "IMG_2402.MOV": {
+  "silencios": [
+   [
+    6.94,
+    7.35
+   ]
+  ],
+  "sons_sem_palavra": []
+ },
+ "IMG_2404.MOV": {
+  "silencios": [
+   [
+    0.01,
+    0.36
+   ],
+   [
+    4.53,
+    4.92
+   ]
+  ],
+  "sons_sem_palavra": []
+ },
+ "IMG_2405.MOV": {
+  "silencios": [
+   [
+    0.15,
+    0.46
+   ],
+   [
+    5.31,
+    5.82
+   ]
+  ],
+  "sons_sem_palavra": []
+ },
+ "IMG_2387.MOV": {
+  "silencios": [
+   [
+    0.0,
+    0.59
+   ],
+   [
+    7.48,
+    7.9
+   ]
+  ],
+  "sons_sem_palavra": []
+ },
+ "IMG_2388.MOV": {
+  "silencios": [
+   [
+    0.0,
+    0.51
+   ],
+   [
+    0.54,
+    1.01
+   ],
+   [
+    4.6,
+    5.13
+   ]
+  ],
+  "sons_sem_palavra": []
+ }
+}

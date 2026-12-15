@@ -1,0 +1,160 @@
+{
+ "objetivo": "Imagens para um Reels publicitário da GE Fishing (camisas de pesca personalizadas): cenas de abertura, pescador e grupo, em camadas para motion graphics.",
+ "contexto": "Narração: \"Pra quem vive a pescaria de verdade, a GE Fishing criou a camisa certa. Estampa total, gola alta com zíper, feita pra acompanhar você do amanhecer ao último lance e vestir a sua turma inteira. Com a marca do seu grupo. Vem pra maior, vem pra melhor, vem pra GE!\"",
+ "estilo_global": "Fotografia publicitária cinematográfica e realista de pescaria em rio brasileiro (Amazônia/Araguaia), luz de amanhecer/fim de tarde, cores ricas, contraste alto, nitidez de campanha. A identidade da marca é azul-marinho + verde-limão + branco; as camisas reais são a prioridade absoluta e não podem mudar. Sem texto, logos extras, marcas d'água ou marcas de terceiros.",
+ "proporcao_final": "9:16 vertical (Reels 1080x1920)",
+ "referencias": [
+  {
+   "arquivo": "C:\\GE_Studio\\02-biblioteca\\marca\\ge-fishing\\camisas\\tucunare-preto-verde\\mockup-frente-costas.png",
+   "nome": "camisa-tucunare-preto-verde.png",
+   "finalidade": "PRODUTO REAL (prioridade máxima): estampa, cores, logo e modelagem da camisa preto/verde. A peça da esquerda é a frente."
+  },
+  {
+   "arquivo": "C:\\GE_Studio\\02-biblioteca\\marca\\ge-fishing\\camisas\\peixe-amarelo-preto\\mockup-frente-costas.png",
+   "nome": "camisa-peixe-amarelo-preto.png",
+   "finalidade": "PRODUTO REAL (prioridade máxima): estampa, cores, logo e modelagem da camisa amarela/preta. A peça da esquerda é a frente."
+  },
+  {
+   "arquivo": "C:\\GE_Studio\\03-pesquisa\\ge-fishing-instagram\\capas-2026-11-27\\09-reel-2024-11-29.jpg",
+   "nome": "ig-pesca-real.jpg",
+   "finalidade": "Instagram da marca: clima da pesca real (água, barco, peixe). Só ambiente e cor."
+  },
+  {
+   "arquivo": "C:\\GE_Studio\\03-pesquisa\\ge-fishing-instagram\\capas-2026-11-27\\04-reel-2026-09-21.jpg",
+   "nome": "ig-camisa-vestida.jpg",
+   "finalidade": "Instagram da marca: caimento da camisa sublimada no corpo. Só caimento; não copiar a pessoa nem a estampa desta foto."
+  }
+ ],
+ "ativos": [
+  {
+   "id": "c1-agua",
+   "cena": "c1 (fundo)",
+   "destino": "abertura 0–2 s, camada de fundo",
+   "filename": "c1-agua.png",
+   "formato": "PNG",
+   "proporcao": "vertical 2:3 (ou 9:16)",
+   "min_w": 1024,
+   "min_h": 1536,
+   "transparent": false,
+   "pose": "superfície de rio escuro vista de perto e um pouco de cima, água agitada e respingos no centro, como se algo fosse sair da água; espaço livre no terço de cima para o título",
+   "iluminacao": "fim de tarde, luz dourada de recorte nas gotas, fundo escuro azulado",
+   "personagem": "sem peixe, sem pessoas, só a água",
+   "proibidos": "peixe, pessoas, barco, texto, logos",
+   "continuidade": "a camada c1-tucunare vai por cima desta",
+   "references": [
+    "ig-pesca-real.jpg"
+   ],
+   "criterios": [
+    "vertical, pelo menos 1024x1536",
+    "sem peixe nem pessoas",
+    "respingos no centro, área escura e limpa no alto"
+   ],
+   "import_to": "pecas/gpt/c1-agua.png"
+  },
+  {
+   "id": "c1-tucunare",
+   "cena": "c1 (frente)",
+   "destino": "abertura 0–2 s, camada do peixe saltando",
+   "filename": "c1-tucunare.png",
+   "formato": "PNG",
+   "proporcao": "1:1",
+   "min_w": 1024,
+   "min_h": 1024,
+   "transparent": true,
+   "pose": "tucunaré-açu fotográfico saltando para fora da água na diagonal, boca aberta, corpo arqueado, gotas e respingos colados ao corpo",
+   "iluminacao": "luz dourada de fim de tarde vindo de trás (recorte nas bordas)",
+   "personagem": "tucunaré-açu realista: corpo amarelo-esverdeado, 3 faixas pretas verticais, olho vermelho, mancha ocelada na cauda (o mesmo peixe da estampa da camisa preto/verde, em versão foto)",
+   "proibidos": "fundo, água em volta (só os respingos colados ao peixe), anzol, linha, texto",
+   "continuidade": "vai sobre c1-agua",
+   "references": [
+    "camisa-tucunare-preto-verde.png"
+   ],
+   "criterios": [
+    "PNG com fundo transparente de verdade",
+    "peixe inteiro, nada cortado nas bordas",
+    "espécie e cores do tucunaré corretas"
+   ],
+   "import_to": "pecas/gpt/c1-tucunare.png"
+  },
+  {
+   "id": "c5-rio-fundo",
+   "cena": "c5 (fundo)",
+   "destino": "cena do pescador, camada de fundo",
+   "filename": "c5-rio-fundo.png",
+   "formato": "PNG",
+   "proporcao": "vertical 2:3 (ou 9:16)",
+   "min_w": 1024,
+   "min_h": 1536,
+   "transparent": false,
+   "pose": "rio largo ao amanhecer visto de dentro de um barco de alumínio (proa no pé da imagem), névoa leve sobre a água, mata ciliar nas margens, sol nascendo no horizonte",
+   "iluminacao": "amanhecer, sol baixo, tons quentes no céu e frios na água",
+   "personagem": "sem pessoas",
+   "proibidos": "pessoas, texto, logos",
+   "continuidade": "a camada c5-pescador vai por cima, à esquerda; deixar o lado esquerdo da proa livre",
+   "references": [
+    "ig-pesca-real.jpg"
+   ],
+   "criterios": [
+    "vertical, pelo menos 1024x1536",
+    "sem pessoas",
+    "horizonte com sol nascendo e névoa"
+   ],
+   "import_to": "pecas/gpt/c5-rio-fundo.png"
+  },
+  {
+   "id": "c5-pescador",
+   "cena": "c5 (frente)",
+   "destino": "cena do pescador, camada da pessoa",
+   "filename": "c5-pescador.png",
+   "formato": "PNG",
+   "proporcao": "vertical 2:3",
+   "min_w": 1024,
+   "min_h": 1536,
+   "transparent": true,
+   "pose": "pescador em pé, corpo em 3/4 virado para a direita, dos joelhos para cima, segurando com as duas mãos uma vara de pesca com carretilha apontada para cima e para a direita, olhando para o horizonte, confiante; a estampa da frente da camisa bem visível",
+   "iluminacao": "amanhecer, luz quente lateral da direita, combinando com c5-rio-fundo",
+   "personagem": "homem brasileiro adulto (30 a 45 anos), barba curta, boné escuro liso (sem marca), bermuda escura. A camisa é EXATAMENTE a do mockup camisa-tucunare-preto-verde.png (FRENTE): preto em cima com degradê para verde embaixo, respingos verdes nos ombros, pinceladas verdes nas mangas, tucunaré pintado subindo na frente, gola alta preta com zíper, manga longa, logo GE (mão) branco no peito esquerdo e o retângulo \"SUA LOGO\" no peito direito. Não redesenhar nem simplificar a estampa.",
+   "proibidos": "fundo (transparente), mudar a estampa/cores/logo da camisa, outras marcas, texto",
+   "continuidade": "vai sobre c5-rio-fundo; mesma luz",
+   "references": [
+    "camisa-tucunare-preto-verde.png",
+    "ig-camisa-vestida.jpg"
+   ],
+   "criterios": [
+    "PNG com fundo transparente de verdade",
+    "camisa IGUAL ao mockup preto/verde (estampa, logo GE, \"SUA LOGO\", gola com zíper)",
+    "vara e carretilha inteiras no quadro",
+    "mãos naturais (5 dedos)"
+   ],
+   "import_to": "pecas/gpt/c5-pescador.png"
+  },
+  {
+   "id": "c6-grupo",
+   "cena": "c6",
+   "destino": "cena da turma",
+   "filename": "c6-grupo.png",
+   "formato": "PNG",
+   "proporcao": "vertical 2:3 (ou 9:16)",
+   "min_w": 1024,
+   "min_h": 1536,
+   "transparent": false,
+   "pose": "quatro amigos adultos lado a lado na beira do rio (dois na frente, dois atrás), sorrindo e comemorando, um deles segurando um tucunaré com as duas mãos, outro com a vara no ombro; enquadramento da cintura para cima, espaço livre no terço de cima para o título",
+   "iluminacao": "fim de tarde, luz dourada de lado, fundo do rio levemente desfocado",
+   "personagem": "quatro homens brasileiros de idades e tipos físicos diferentes (25 a 55 anos). A camisa é EXATAMENTE a do mockup camisa-peixe-amarelo-preto.png (FRENTE): amarela com escamas no peito, retícula de pontos preta, barra preta embaixo e nos punhos, peixe dourado na frente, gola alta preta com zíper, manga longa, logo GE (mão) preto no peito esquerdo e o retângulo \"SUA LOGO\" no peito direito. Todos usam a MESMA camisa. Não redesenhar nem simplificar a estampa.",
+   "proibidos": "camisas diferentes entre eles, mudar estampa/cores/logo, outras marcas, texto",
+   "continuidade": "ativo único desta cena",
+   "references": [
+    "camisa-peixe-amarelo-preto.png",
+    "ig-camisa-vestida.jpg",
+    "ig-pesca-real.jpg"
+   ],
+   "criterios": [
+    "vertical, pelo menos 1024x1536",
+    "as quatro camisas IGUAIS ao mockup amarelo/preto",
+    "rostos e mãos naturais",
+    "alto da imagem livre para texto"
+   ],
+   "import_to": "pecas/gpt/c6-grupo.png"
+  }
+ ]
+}

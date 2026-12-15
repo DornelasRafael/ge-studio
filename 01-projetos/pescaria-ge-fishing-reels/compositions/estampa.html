@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0a2647; }
+    #es-cena, #es-tudo { position: absolute; inset: 0; }
+    #es-cam { position: absolute; inset: 0; transform-origin: 600px 700px; }
+    #es-img { position: absolute; left: -90px; top: -120px; width: 1196px; height: 2127px; }
+    #es-sombra { position: absolute; inset: 0;
+      background: linear-gradient(to right, rgba(4,16,31,0.78) 0%, rgba(4,16,31,0.35) 42%, rgba(4,16,31,0) 62%); }
+    .es-palavra { position: absolute; left: 128px; font-family: 'League Gothic', sans-serif; font-size: 190px; line-height: 1;
+      letter-spacing: 3px; text-transform: uppercase; color: #fff; text-shadow: 0 10px 30px rgba(0,0,0,0.6); }
+    #es-p1 { top: 800px; }
+    #es-p2 { top: 975px; color: #85C107; }
+  </style>
+  <div id="root" data-composition-id="estampa" data-width="1080" data-height="1920">
+    <div id="es-cena" class="clip" data-start="0" data-duration="1.05" data-track-index="0" data-layout-allow-overflow data-layout-allow-overlap>
+     <div id="es-tudo">
+      <div id="es-cam"><img id="es-img" src="assets/img/close-estampa.png" alt="" /></div>
+      <div id="es-sombra"></div>
+      <div id="es-p1" class="es-palavra">Estampa</div>
+      <div id="es-p2" class="es-palavra">Total</div>
+     </div>
+    </div>
+  </div>
+  <script>
+    // Cena 3 (5,15–6,20 s): close rápido da estampa do tucunaré (costas da camisa preto -> verde), entra e sai em chicote.
+    // Tempos locais: "Estampa" 0,13 · "total" 0,66.
+    const DUR = 1.05;
+    const tl = gsap.timeline({ paused: true });
+    tl.from('#es-tudo', { x: 1250, duration: 0.24, ease: 'expo.out' }, 0);
+    tl.fromTo('#es-cam', { scale: 1.0, y: 0 }, { scale: 1.07, y: -150, duration: DUR, ease: 'none' }, 0);
+    tl.from('#es-p1', { x: -120, opacity: 0, duration: 0.24, ease: 'power3.out' }, 0.1);
+    tl.fromTo('#es-p2', { scale: 1.5, opacity: 0, transformOrigin: '0% 50%' }, { scale: 1, opacity: 1, duration: 0.2, ease: 'back.out(2)' }, 0.62);
+    tl.to('#es-tudo', { x: -1300, duration: 0.17, ease: 'power3.in' }, DUR - 0.17);
+    window.__timelines['estampa'] = tl;
+  </script>
+</template>

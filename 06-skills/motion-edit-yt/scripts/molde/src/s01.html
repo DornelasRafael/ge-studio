@@ -1,0 +1,65 @@
+META s01 0.0167 3.0826 5
+===CSS===
+#s01-w{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#s01-ret{position:absolute;left:189.75px;top:825px;width:489px;height:440px;border-radius:25px;
+  background:linear-gradient(to top right,rgb(0,162,155),rgb(0,134,127) 45%,rgb(0,99,97))}
+#s01-foto{position:absolute;left:209.9px;top:922.4px;width:737.3px;height:737.3px}
+#s01-ideas{font-family:'SFH';font-size:125.50px;left:212.25px;top:432.03px;background:linear-gradient(to bottom,#004f49 0%,#004f49 22%,#057872 45%,#07a69e 66%,#00aba6 84%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;padding-right:12px}
+#s01-arent{font-family:'SFH';font-size:157.57px;left:259.88px;top:531.34px;color:#010101}
+#s01-created{font-family:'SFH';font-size:170.20px;left:75.00px;top:655.55px;color:#010101}
+#s01-tag{position:absolute;left:840px;top:672px;width:0;height:0}
+#s01-tagc{position:absolute;left:-151.1px;top:-45.2px;width:302.2px;height:90.5px;border-radius:16px;background:#f8e601;
+  box-shadow:0 0 0 1.5px rgba(120,103,0,0.55)}
+#s01-tagt{font-family:'NHM';font-size:74.00px;left:-98.6px;top:-58px;color:#080800}
+#s01-leg1{font-family:'HNL';font-size:40.65px;left:233.06px;top:1669.70px;color:#121212}
+#s01-leg2{font-family:'HNL';font-size:40.65px;left:241.88px;top:1718.60px;color:#121212}
+#s01-leg2 b{font-weight:normal;color:#0da39e}
+.s01-barra{position:absolute;background:#e4e4e4;filter:blur(3px)}
+#s01-sol{position:absolute;left:1002px;top:1002px;width:0;height:0}
+#s01-sol2{position:absolute;left:60px;top:1905px;width:0;height:0}
+#s01-created .ch{will-change:opacity,filter}
+===HTML===
+<div id="s01-w">
+  <div class="s01-barra" style="left:0;top:-20px;width:75px;height:260px"></div>
+  <div class="s01-barra" style="left:99px;top:-20px;width:115px;height:173px"></div>
+  <div class="s01-barra" style="left:248px;top:-20px;width:108px;height:65px"></div>
+  <div class="s01-barra" style="left:750px;top:1725px;width:68px;height:260px"></div>
+  <div class="s01-barra" style="left:848px;top:1643px;width:75px;height:340px"></div>
+  <div id="s01-sol"><svg id="s01-solsvg" width="1" height="1" style="left:0;top:0;opacity:0.55;filter:blur(5px)"><g fill="#54c0bc" stroke="#54c0bc" stroke-width="14" stroke-linecap="round"><circle cx="0" cy="0" r="62"/><line x1="74.0" y1="0.0" x2="100.0" y2="0.0"/><line x1="52.3" y1="52.3" x2="70.7" y2="70.7"/><line x1="0.0" y1="74.0" x2="0.0" y2="100.0"/><line x1="-52.3" y1="52.3" x2="-70.7" y2="70.7"/><line x1="-74.0" y1="0.0" x2="-100.0" y2="0.0"/><line x1="-52.3" y1="-52.3" x2="-70.7" y2="-70.7"/><line x1="-0.0" y1="-74.0" x2="-0.0" y2="-100.0"/><line x1="52.3" y1="-52.3" x2="70.7" y2="-70.7"/></g></svg></div>
+  <div id="s01-sol2"><svg id="s01-sol2svg" width="1" height="1" style="left:0;top:0;opacity:0.5;filter:blur(5px)"><g fill="#54c0bc" stroke="#54c0bc" stroke-width="14" stroke-linecap="round"><circle cx="0" cy="0" r="70"/><line x1="82.0" y1="0.0" x2="108.0" y2="0.0"/><line x1="58.0" y1="58.0" x2="76.4" y2="76.4"/><line x1="0.0" y1="82.0" x2="0.0" y2="108.0"/><line x1="-58.0" y1="58.0" x2="-76.4" y2="76.4"/><line x1="-82.0" y1="0.0" x2="-108.0" y2="0.0"/><line x1="-58.0" y1="-58.0" x2="-76.4" y2="-76.4"/><line x1="-0.0" y1="-82.0" x2="-0.0" y2="-108.0"/><line x1="58.0" y1="-58.0" x2="76.4" y2="-76.4"/></g></svg></div>
+  <div id="s01-ret"></div>
+  <img id="s01-foto" src="assets/img/poltrona.png">
+  <div id="s01-ideas" class="t">Essa Ideia</div>
+  <div id="s01-arent" class="t">Você</div>
+  <div id="s01-created" class="t">{{ch:Descartou}}</div>
+  <div id="s01-tag"><div id="s01-tagc"></div><div id="s01-tagt" class="t">quase</div></div>
+  <div id="s01-leg1" class="t">A ideia que você quase jogou fora</div>
+  <div id="s01-leg2" class="t">pode ser <b>a que mais importa.</b></div>
+</div>
+===JS===
+const WQ=Q([[-14.001,-14],[0.000,0],[14.001,14],[71.730,44],[90.729,63],[155.928,92],[163.929,100],[200.028,117],[208.029,125],[223.029,140],[247.032,155],[260.031,168],[309.129,186],[315.630,192.5],[379.560,229],[396.561,246],[439.710,269],[482.859,292]]); const TR=t=>WQ(t)/30;   // cúbica monotônica: sem tranco de velocidade nas emendas
+const TWq=L([[0.000,0.000],[8.400,8.400],[31.830,30.600],[42.030,43.200],[52.830,55.200],[72.630,71.400],[86.430,85.200],[97.830,95.700],[110.430,109.500],[125.430,122.100],[133.830,126.900],[163.230,156.300],[170.430,162.900],[174.030,166.500],[186.030,175.500],[207.030,196.500],[243.030,226.500],[259.830,243.300],[284.430,269.700],[296.430,279.300],[318.030,300.900],[357.030,337.200],[372.060,350.400],[392.460,370.800],[412.860,394.200],[424.110,402.000],[439.710,417.600]]); const TW=t=>TWq(t)/30;
+const CS=Q([[1,12.4958],[2,11.9019],[3,10.6318],[4,8.9682],[5,7.1924],[6,5.5451],[7,4.2263],[8,3.2885],[9,2.6797],[10,2.2842],[11,2.0206],[12,1.8406],[13,1.7128],[14,1.6155],[15,1.5343],[16,1.4648],[17,1.4054],[18,1.3544],[19,1.3106],[20,1.2731],[21,1.2408],[22,1.2129],[23,1.1888],[24,1.1677],[25,1.1492],[26,1.1327],[27,1.1176],[28,1.1036],[29,1.0906],[30,1.0784],[31,1.0672],[32,1.0567],[33,1.0471],[34,1.0382],[35,1.03],[36,1.0225],[37,1.0156],[38,1.0094],[39,1.0038],[40,0.9987],[41,0.9942],[42,0.9903],[43,0.9868],[44,0.9838],[45,0.9812],[46,0.9791],[47,0.9775],[48,0.9762],[49,0.9753],[50,0.9748],[51,0.9747],[52,0.9749],[53,0.9754],[64,0.9786]]), PU=Q([[44,0],[45,2.7],[46,8.2],[47,16.6],[48,28.5],[49,45.9],[50,71.2],[51,106.9],[52,154.7],[53,214.9],[54,281.3],[55,346.5],[56,404.3],[57,454.1],[58,496.8],[59,533.4],[60,564.8],[61,591.8],[62,615.6],[63,636.8],[64,655.8],[65,673],[66,688.6],[67,702.9],[68,716.2],[69,728.6],[70,740],[71,750.6],[72,760.4],[73,769.4],[74,777.6],[75,785.1],[76,792],[77,798.2],[78,803.8],[79,808.9],[80,813.5],[81,817.6],[82,821.3],[83,824.5],[84,827.5],[85,830.1],[86,832.5],[87,834.6],[88,836.5],[89,838.3],[90,840]]), ZB=12;
+const iY=Q([[12,-9],[14,-9],[16,-6.6],[18,-6.1],[20,-1.2],[24,-1],[30,0]]), iS=Q([[14,1],[16,1.02],[18,1.022],[20,1.008],[22,1.003],[24,1]]);
+// tempo novo (quadros do áudio): "você" 1,02 · "quase" 1,45 · "descartou" 1,85
+const aO=Q([[18,0],[20,0.12],[22,0.38],[24,0.7],[26,0.9],[28,1]]), aB=Q([[18,16],[21,11],[24,6],[27,2],[30,0]]);
+const aY=Q([[18,24],[23,17],[26,12],[29,7],[32,3.5],[36,1],[40,0]]);
+const tX=Q([[33,190],[34,130],[35,98],[36,70],[37,49],[38,34],[39,23],[40,14],[41,8],[42,3.5],[43,1.2],[45,0]]);
+const tR=Q([[33,0],[35,-2.5],[36,-4.5],[38,-9.9],[39,-12.1],[40,-13.6],[41,-14.8],[42,-15.9],[43,-16.6],[45,-17.2],[48,-17]]);
+const gO=Q([[34,0],[36,0.3],[38,0.68],[41,1]]), gB=Q([[34,10],[36,7],[38,3.5],[41,0]]);
+const sO=Q([[18,0],[21,0.4],[25,1]]), sS=Q([[18,0.6],[25,1]]);
+const W=$('#s01-w'), CH=$$('#s01-created .ch');
+dirigir('s01',0.0167,3.0826,t=>{
+  const tw=TW(t), q=tw*30, tr=TR(t), s=CS(tr);
+  W.style.transform=`translate(${(360*(1-s)*1.5+PU(tr)*1.5).toFixed(2)}px,${(640*(1-s)*1.5).toFixed(2)}px) scale(${s.toFixed(5)})`;
+  // o borrão do zoom é radial e sai das amostras do render (obturador); aqui só um leve desfoque proporcional à velocidade do zoom
+  const vp=Math.abs(vel(x=>PU(TR(x)),t)), vz=Math.abs(vel(x=>CS(TR(x)),t))/s;
+  mblur(W,0.32*vp*1.5/s,0,ZB*vz/s);
+  P($('#s01-ideas'),{y:iY(tr)*1.5,s:iS(tr)});
+  P($('#s01-arent'),{y:aY(tw)*1.5,o:aO(tw),b:aB(tw)});
+  P($('#s01-tag'),{x:tX(tw)*1.5,r:tR(tw),o:rampa(q,32.5,34)});
+  P($('#s01-leg1'),{o:gO(tw),b:gB(tw)}); P($('#s01-leg2'),{o:gO(tw),b:gB(tw)});
+  P($('#s01-sol'),{o:sO(tw),s:sS(tw)});
+  CH.forEach((c,i)=>{const u=rampa(q,52+i*1.6,52+i*1.6+3.5); c.style.opacity=u.toFixed(3); c.style.filter=u<0.98?`blur(${(3*(1-u)).toFixed(2)}px)`:'none';});
+});

@@ -1,0 +1,254 @@
+{
+ "sfx01": {
+  "arquivo": "pecas/sfx_v06/sfx01_pop_var.wav",
+  "ini_q": 0.0,
+  "dur_q": 21.51,
+  "origem": "pop.mp3",
+  "variacao": "asetrate=40800,aresample=48000"
+ },
+ "sfx02": {
+  "arquivo": "pecas/sfx_v06/sfx02_click.wav",
+  "ini_q": 168.0,
+  "dur_q": 9.77,
+  "origem": "click.mp3",
+  "variacao": ""
+ },
+ "sfx03": {
+  "arquivo": "pecas/sfx_v06/sfx03_impact-bass-1.wav",
+  "ini_q": 202.0,
+  "dur_q": 21.0,
+  "origem": "impact-bass-1.mp3",
+  "variacao": ""
+ },
+ "sfx04": {
+  "arquivo": "pecas/sfx_v06/sfx04_whoosh-short.wav",
+  "ini_q": 211.3,
+  "dur_q": 15.14,
+  "origem": "whoosh-short.mp3",
+  "variacao": ""
+ },
+ "sfx05": {
+  "arquivo": "pecas/sfx_v06/sfx05_impact-bass-2_var.wav",
+  "ini_q": 282.2,
+  "dur_q": 20.76,
+  "origem": "impact-bass-2.mp3",
+  "variacao": "atrim=start=1.9,asetpts=PTS-STARTPTS"
+ },
+ "sfx06": {
+  "arquivo": "pecas/sfx_v06/sfx06_whoosh-cinematic.wav",
+  "ini_q": 296.3,
+  "dur_q": 48.0,
+  "origem": "whoosh-cinematic.mp3",
+  "variacao": ""
+ },
+ "sfx07": {
+  "arquivo": "pecas/sfx_v06/sfx07_key-press.wav",
+  "ini_q": 402.0,
+  "dur_q": 9.9,
+  "origem": "key-press.mp3",
+  "variacao": ""
+ },
+ "sfx08": {
+  "arquivo": "pecas/sfx_v06/sfx08_ping.wav",
+  "ini_q": 432.0,
+  "dur_q": 30.3,
+  "origem": "ping.mp3",
+  "variacao": ""
+ },
+ "sfx09": {
+  "arquivo": "pecas/sfx_v06/sfx09_sparkle.wav",
+  "ini_q": 465.0,
+  "dur_q": 53.47,
+  "origem": "sparkle.mp3",
+  "variacao": ""
+ },
+ "sfx10": {
+  "arquivo": "pecas/sfx_v06/sfx10_whoosh-short_var.wav",
+  "ini_q": 478.3,
+  "dur_q": 16.24,
+  "origem": "whoosh-short.mp3",
+  "variacao": "asetrate=40800,aresample=48000"
+ },
+ "sfx11": {
+  "arquivo": "pecas/sfx_v06/sfx11_riser.wav",
+  "ini_q": 546.8,
+  "dur_q": 46.2,
+  "origem": "riser.mp3",
+  "variacao": ""
+ },
+ "sfx12": {
+  "arquivo": "pecas/sfx_v06/sfx12_pop.wav",
+  "ini_q": 602.0,
+  "dur_q": 18.3,
+  "origem": "pop.mp3",
+  "variacao": ""
+ },
+ "sfx13": {
+  "arquivo": "pecas/sfx_v06/sfx13_pop_var.wav",
+  "ini_q": 682.0,
+  "dur_q": 12.3,
+  "origem": "pop.mp3",
+  "variacao": "asetrate=72000,aresample=48000"
+ },
+ "sfx14": {
+  "arquivo": "pecas/sfx_v06/sfx14_pop_var.wav",
+  "ini_q": 688.0,
+  "dur_q": 10.91,
+  "origem": "pop.mp3",
+  "variacao": "asetrate=81600,aresample=48000"
+ },
+ "sfx15": {
+  "arquivo": "pecas/sfx_v06/sfx15_pop_var.wav",
+  "ini_q": 694.0,
+  "dur_q": 13.03,
+  "origem": "pop.mp3",
+  "variacao": "asetrate=67200,aresample=48000"
+ },
+ "sfx16": {
+  "arquivo": "pecas/sfx_v06/sfx16_whoosh-short_var.wav",
+  "ini_q": 714.8,
+  "dur_q": 9.44,
+  "origem": "whoosh-short.mp3",
+  "variacao": "areverse"
+ },
+ "sfx17": {
+  "arquivo": "pecas/sfx_v06/sfx17_click.wav",
+  "ini_q": 726.0,
+  "dur_q": 9.77,
+  "origem": "click.mp3",
+  "variacao": ""
+ },
+ "sfx18": {
+  "arquivo": "pecas/sfx_v06/sfx18_key-press_var.wav",
+  "ini_q": 741.0,
+  "dur_q": 10.93,
+  "origem": "key-press.mp3",
+  "variacao": "asetrate=43200,aresample=48000"
+ },
+ "sfx19": {
+  "arquivo": "pecas/sfx_v06/sfx19_click_var.wav",
+  "ini_q": 777.0,
+  "dur_q": 8.1,
+  "origem": "click.mp3",
+  "variacao": "asetrate=53760,aresample=48000"
+ },
+ "sfx20": {
+  "arquivo": "pecas/sfx_v06/sfx20_whoosh-short_var.wav",
+  "ini_q": 822.9,
+  "dur_q": 12.6,
+  "origem": "whoosh-short.mp3",
+  "variacao": "asetrate=52800,aresample=48000"
+ },
+ "sfx21": {
+  "arquivo": "pecas/sfx_v06/sfx21_impact-bass-1_var.wav",
+  "ini_q": 1041.0,
+  "dur_q": 24.0,
+  "origem": "impact-bass-1.mp3",
+  "variacao": "lowpass=f=1500"
+ },
+ "sfx22": {
+  "arquivo": "pecas/sfx_v06/sfx22_key-press.wav",
+  "ini_q": 1049.0,
+  "dur_q": 9.9,
+  "origem": "key-press.mp3",
+  "variacao": ""
+ },
+ "sfx23": {
+  "arquivo": "pecas/sfx_v06/sfx23_click.wav",
+  "ini_q": 1196.0,
+  "dur_q": 9.77,
+  "origem": "click.mp3",
+  "variacao": ""
+ },
+ "sfx24": {
+  "arquivo": "pecas/sfx_v06/sfx24_click_var.wav",
+  "ini_q": 1215.0,
+  "dur_q": 10.0,
+  "origem": "click.mp3",
+  "variacao": "asetrate=43200,aresample=48000"
+ },
+ "sfx25": {
+  "arquivo": "pecas/sfx_v06/sfx25_click_var.wav",
+  "ini_q": 1236.0,
+  "dur_q": 11.1,
+  "origem": "click.mp3",
+  "variacao": "asetrate=38400,aresample=48000"
+ },
+ "sfx26": {
+  "arquivo": "pecas/sfx_v06/sfx26_impact-bass-2_var.wav",
+  "ini_q": 1274.2,
+  "dur_q": 20.76,
+  "origem": "impact-bass-2.mp3",
+  "variacao": "atrim=start=1.9,asetpts=PTS-STARTPTS"
+ },
+ "sfx27": {
+  "arquivo": "pecas/sfx_v06/sfx27_whoosh-short.wav",
+  "ini_q": 1300.3,
+  "dur_q": 15.14,
+  "origem": "whoosh-short.mp3",
+  "variacao": ""
+ },
+ "sfx28": {
+  "arquivo": "pecas/sfx_v06/sfx28_pop.wav",
+  "ini_q": 1435.0,
+  "dur_q": 18.3,
+  "origem": "pop.mp3",
+  "variacao": ""
+ },
+ "sfx29": {
+  "arquivo": "pecas/sfx_v06/sfx29_typing.wav",
+  "ini_q": 1515.0,
+  "dur_q": 28.5,
+  "origem": "typing.mp3",
+  "variacao": ""
+ },
+ "sfx30": {
+  "arquivo": "pecas/sfx_v06/sfx30_ping_var.wav",
+  "ini_q": 1545.0,
+  "dur_q": 12.6,
+  "origem": "ping.mp3",
+  "variacao": "asetrate=57600,aresample=48000"
+ },
+ "sfx31": {
+  "arquivo": "pecas/sfx_v06/sfx31_whoosh-cinematic.wav",
+  "ini_q": 1557.3,
+  "dur_q": 48.0,
+  "origem": "whoosh-cinematic.mp3",
+  "variacao": ""
+ },
+ "sfx32": {
+  "arquivo": "pecas/sfx_v06/sfx32_impact-bass-1.wav",
+  "ini_q": 1638.0,
+  "dur_q": 45.0,
+  "origem": "impact-bass-1.mp3",
+  "variacao": ""
+ },
+ "sfx33": {
+  "arquivo": "pecas/sfx_v06/sfx33_key-press.wav",
+  "ini_q": 1650.0,
+  "dur_q": 9.9,
+  "origem": "key-press.mp3",
+  "variacao": ""
+ },
+ "sfx34": {
+  "arquivo": "pecas/sfx_v06/sfx34_key-press_var.wav",
+  "ini_q": 1668.0,
+  "dur_q": 10.93,
+  "origem": "key-press.mp3",
+  "variacao": "asetrate=43200,aresample=48000"
+ },
+ "sfx35": {
+  "arquivo": "pecas/sfx_v06/sfx35_click.wav",
+  "ini_q": 1686.0,
+  "dur_q": 9.77,
+  "origem": "click.mp3",
+  "variacao": ""
+ },
+ "sfx36": {
+  "arquivo": "pecas/sfx_v06/sfx36_sparkle.wav",
+  "ini_q": 1690.0,
+  "dur_q": 48.0,
+  "origem": "sparkle.mp3",
+  "variacao": ""
+ }
+}

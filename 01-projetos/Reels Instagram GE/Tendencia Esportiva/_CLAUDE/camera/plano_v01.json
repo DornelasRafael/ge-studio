@@ -1,0 +1,38 @@
+{
+ "versao": "v01",
+ "obs": "quadros na sequência (30 qps). s = escala (1 = quadro inteiro do 4K); olhos = altura dos olhos na tela (0-1); dx/dy = deslocamento em px da tela 1080x1920. O rosto (YuNet) é seguido com suavização de 0,6 s. Sem limite de margem a câmera fica presa na borda (nunca mostra fora do quadro).",
+ "suavizar_s": 0.6,
+ "segmentos": [
+  {"seg": 1, "s": 1.0, "olhos": 0.44},
+  {"seg": 2, "s": 1.18, "olhos": 0.32},
+  {"seg": 3, "s": 1.0, "olhos": 0.42},
+  {"seg": 4, "s": 1.16, "olhos": 0.40},
+  {"seg": 5, "s": 1.16, "olhos": 0.39},
+  {"seg": 6, "s": 1.15, "olhos": 0.42},
+  {"seg": 7, "s": 1.0, "olhos": 0.41},
+  {"seg": 8, "s": 1.14, "olhos": 0.37},
+  {"seg": 9, "s": 1.0, "olhos": 0.42}
+ ],
+ "movimentos": [
+  {"id": "cam01", "desc": "s01 abre aberto e aproxima devagar sob o mo01", "canal": "s", "q0": 0, "q1": 213, "ate": 1.07, "curva": "linear"},
+  {"id": "cam02", "desc": "s02 chega de baixo (o mo01 sai para cima) e freia", "canal": "s", "q0": 214, "q1": 229, "de": 1.32, "ate": 1.18, "curva": "expo.out", "salto_ok": true},
+  {"id": "cam03", "desc": "punch seco em 'vem ca' (9,57 s)", "canal": "s", "q0": 287, "q1": 296, "ate": 1.27, "curva": "power2.out", "salto_ok": true, "som": "punch", "forca": 0.5},
+  {"id": "cam04", "desc": "segue chegando perto depois do punch", "canal": "s", "q0": 297, "q1": 320, "ate": 1.31, "curva": "linear"},
+  {"id": "cam05", "desc": "acelera para dentro do rosto até o corte para o mo02", "canal": "s", "q0": 320, "q1": 328, "ate": 1.45, "curva": "power4.in", "salto_ok": true},
+  {"id": "cam06", "desc": "s04 chega da direita (o mo02 sai para a esquerda) e freia", "canal": "s", "q0": 482, "q1": 497, "de": 1.26, "ate": 1.16, "curva": "expo.out", "salto_ok": true},
+  {"id": "cam06b", "desc": "parte lateral da chegada do cam06", "canal": "dx", "q0": 482, "q1": 497, "de": 150, "ate": 0, "curva": "expo.out", "salto_ok": true},
+  {"id": "cam07", "desc": "aproximação lenta em 'estética viu gente' antes do mo03", "canal": "s", "q0": 497, "q1": 565, "ate": 1.22, "curva": "sine.inOut"},
+  {"id": "cam08", "desc": "troca escondida sob o mo03 opaco (566-709): prepara o recuo", "canal": "s", "q0": 640, "q1": 641, "ate": 1.26, "curva": "linear", "salto_ok": true},
+  {"id": "cam08b", "desc": "olhos mais baixos para o mo04 no topo (escondido)", "canal": "olhos", "q0": 640, "q1": 641, "ate": 0.44, "curva": "linear", "salto_ok": true},
+  {"id": "cam09", "desc": "rosto reaparece já recuando devagar, topo livre para o mo04", "canal": "s", "q0": 700, "q1": 824, "ate": 1.08, "curva": "power2.out"},
+  {"id": "cam10", "desc": "s05 chega de baixo (o mo04 sai para cima) e freia", "canal": "s", "q0": 825, "q1": 840, "de": 1.26, "ate": 1.16, "curva": "expo.out", "salto_ok": true},
+  {"id": "cam10b", "desc": "parte vertical da chegada do cam10", "canal": "dy", "q0": 825, "q1": 840, "de": 140, "ate": 0, "curva": "expo.out", "salto_ok": true},
+  {"id": "cam11", "desc": "recuo lento revelando a camisa ('estilo... mesma peça', 28,83-31,60)", "canal": "s", "q0": 865, "q1": 947, "ate": 1.0, "curva": "power2.inOut"},
+  {"id": "cam12", "desc": "s06 fechado, aproximação lenta; mo05 entra em 1041 no topo", "canal": "s", "q0": 948, "q1": 1089, "ate": 1.19, "curva": "linear"},
+  {"id": "cam13", "desc": "s07 aberto sob o mo05, aproximação lenta", "canal": "s", "q0": 1090, "q1": 1302, "ate": 1.05, "curva": "linear"},
+  {"id": "cam14", "desc": "s08 chega de baixo (o mo05 sai para cima) e freia", "canal": "s", "q0": 1303, "q1": 1318, "de": 1.26, "ate": 1.14, "curva": "expo.out", "salto_ok": true},
+  {"id": "cam14b", "desc": "parte vertical da chegada do cam14", "canal": "dy", "q0": 1303, "q1": 1318, "de": 140, "ate": 0, "curva": "expo.out", "salto_ok": true},
+  {"id": "cam15", "desc": "deriva lenta de aproximação ('cada vez mais... dia a dia') até o corte", "canal": "s", "q0": 1319, "q1": 1434, "ate": 1.26, "curva": "sine.inOut"},
+  {"id": "cam16", "desc": "s09 aberto sob o mo06, aproximação lenta", "canal": "s", "q0": 1435, "q1": 1587, "ate": 1.05, "curva": "linear"}
+ ]
+}

@@ -1,0 +1,91 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #04101f; }
+    #ab-cena, #ab-tudo { position: absolute; inset: 0; }
+    #ab-cam { position: absolute; inset: 0; transform-origin: 520px 1250px; }
+    #ab-agua { position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; object-fit: cover; }
+    #ab-brilho { position: absolute; left: 160px; top: 900px; width: 720px; height: 720px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,214,140,0.55) 0%, rgba(255,190,90,0.18) 38%, rgba(255,190,90,0) 70%);
+      mix-blend-mode: screen; opacity: 0; }
+    #ab-vinheta { position: absolute; inset: 0;
+      background: radial-gradient(120% 80% at 50% 55%, rgba(4,16,31,0) 45%, rgba(4,16,31,0.75) 100%),
+                  linear-gradient(to bottom, rgba(4,16,31,0.7) 0%, rgba(4,16,31,0) 38%); }
+    #ab-peixe-area { position: absolute; inset: 0; }
+    #ab-peixe { position: absolute; left: 135px; top: 730px; width: 860px; height: 860px; }
+    #ab-gotas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ab-linha { position: absolute; left: 0; width: 1080px; text-align: center; font-family: 'League Gothic', sans-serif;
+      text-transform: uppercase; line-height: 1; color: #ffffff; text-shadow: 0 8px 28px rgba(0,0,0,0.55); }
+    .ab-linha span { display: inline-block; }
+    #ab-t1 { top: 300px; font-size: 92px; letter-spacing: 2px; }
+    #ab-t1 span { margin: 0 9px; }
+    #ab-t2 { top: 392px; font-size: 212px; letter-spacing: 3px; color: #85C107; }
+  </style>
+  <div id="root" data-composition-id="abertura" data-width="1080" data-height="1920">
+    <div id="ab-cena" class="clip" data-start="0" data-duration="2.45" data-track-index="0" data-layout-allow-overflow data-layout-allow-overlap>
+     <div id="ab-tudo">
+      <div id="ab-cam">
+        <img id="ab-agua" src="assets/img/agua.jpg" alt="" />
+        <div id="ab-brilho"></div>
+        <div id="ab-vinheta"></div>
+        <div id="ab-peixe-area"><img id="ab-peixe" src="assets/img/tucunare.png" alt="" /></div>
+        <svg id="ab-gotas" viewBox="0 0 1080 1920"></svg>
+      </div>
+      <div id="ab-t1" class="ab-linha"><span>Feito</span><span>para</span><span>quem</span><span>ama</span></div>
+      <div id="ab-t2" class="ab-linha"><span id="ab-pescar">Pescar!</span></div>
+     </div>
+    </div>
+  </div>
+  <script>
+    // Cena 1 (0–2,45 s): o tucunaré salta do respingo, gotas, câmera chegando; "FEITO PARA QUEM AMA / PESCAR!".
+    // render(t) cuida do peixe, da linha d'água, das gotas e do tremor; GSAP cuida dos textos e da saída.
+    const DUR = 2.45;
+    const clamp = (x, a, b) => Math.min(b, Math.max(a, x)), lerp = (a, b, u) => a + (b - a) * u;
+    const prog = (t, a, b) => clamp((t - a) / (b - a), 0, 1);
+    const sm = (a, b, x) => { const u = prog(x, a, b); return u * u * (3 - 2 * u); };
+    const hash = i => { const s = Math.sin(i * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
+    const peixe = document.getElementById('ab-peixe'), area = document.getElementById('ab-peixe-area');
+    const cam = document.getElementById('ab-cam'), brilho = document.getElementById('ab-brilho');
+    const svg = document.getElementById('ab-gotas'), NS = 'http://www.w3.org/2000/svg', GOTAS = [];
+    for (let i = 0; i < 24; i++) { const c = document.createElementNS(NS, 'circle');
+      c.setAttribute('r', (4 + 7 * hash(i + 3)).toFixed(1)); c.setAttribute('fill', '#fff1d2'); c.setAttribute('opacity', '0');
+      svg.appendChild(c); GOTAS.push(c); }
+    const RESP = [505, 1250];                         // centro do respingo na foto
+
+    function render(t) {
+      // salto: sai de baixo da linha d'água, desacelera no alto e fica "pairando" (deriva lenta)
+      const u = prog(t, 0, 0.85), e = 1 - Math.pow(1 - u, 3), d = sm(0.85, DUR, t);
+      const x = lerp(-90, 0, e) + 18 * d, y = lerp(760, 0, e) - 22 * d;
+      const r = lerp(34, -3, e) - 5 * d, s = lerp(0.9, 1, e) + 0.05 * d;
+      peixe.style.transform = `translate(${x.toFixed(2)}px, ${y.toFixed(2)}px) rotate(${r.toFixed(3)}deg) scale(${s.toFixed(4)})`;
+      // linha d'água: esconde o peixe abaixo do respingo enquanto ele sai, depois desce e libera a cauda
+      const linha = 1200 + 900 * sm(0.45, 1.0, t);
+      const m = `linear-gradient(to bottom, #000 0px, #000 ${linha.toFixed(0)}px, transparent ${(linha + 120).toFixed(0)}px)`;
+      area.style.webkitMaskImage = m; area.style.maskImage = m;
+      // câmera: chega devagar; tremor curto quando o peixe rompe a água
+      const tre = Math.exp(-6 * Math.max(0, t - 0.18)) * sm(0.12, 0.2, t);
+      const cx = 7 * tre * Math.sin(2 * Math.PI * 11 * t), cy = 9 * tre * Math.sin(2 * Math.PI * 13 * t + 1);
+      cam.style.transform = `translate(${cx.toFixed(2)}px, ${cy.toFixed(2)}px) scale(${(1.02 + 0.08 * sm(0, DUR, t)).toFixed(4)})`;
+      brilho.style.opacity = (0.9 * sm(0.1, 0.3, t) * (1 - 0.6 * sm(0.5, 1.6, t))).toFixed(3);
+      // gotas do respingo (trajetórias fixas por índice, com gravidade)
+      GOTAS.forEach((g, i) => {
+        const nasce = 0.14 + 0.012 * i, vida = 0.75 + 0.35 * hash(i + 9), a = (t - nasce) / vida;
+        if (a <= 0 || a >= 1) { g.setAttribute('opacity', '0'); return; }
+        const ang = (-90 + (hash(i) - 0.5) * 120) * Math.PI / 180, v = 700 + 900 * hash(i + 21), s2 = a * vida;
+        g.setAttribute('cx', (RESP[0] + (hash(i + 5) - 0.5) * 120 + Math.cos(ang) * v * s2).toFixed(1));
+        g.setAttribute('cy', (RESP[1] + Math.sin(ang) * v * s2 + 0.5 * 2600 * s2 * s2).toFixed(1));
+        g.setAttribute('opacity', (0.9 * (1 - a)).toFixed(3));
+      });
+    }
+
+    const tl = gsap.timeline({ paused: true });
+    const relogio = { t: 0 };
+    tl.to(relogio, { t: DUR, duration: DUR, ease: 'none', onUpdate: () => render(relogio.t) }, 0);
+    // textos: "FEITO PARA QUEM AMA" palavra a palavra; "PESCAR!" bate na palavra "pescaria"
+    tl.from('#ab-t1 span', { y: 70, opacity: 0, duration: 0.32, ease: 'power3.out', stagger: 0.1 }, 0.32);
+    tl.fromTo('#ab-pescar', { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.24, ease: 'back.out(2.2)' }, 1.1);
+    // saída: chicote para cima (o desfoque de movimento faz o rastro)
+    tl.to('#ab-tudo', { y: -1500, duration: 0.2, ease: 'power3.in' }, DUR - 0.2);
+    render(0);
+    window.__timelines['abertura'] = tl;
+  </script>
+</template>

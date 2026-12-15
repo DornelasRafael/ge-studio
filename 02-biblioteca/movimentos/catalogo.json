@@ -1,0 +1,646 @@
+{
+ "versao": 1,
+ "esqueleto_padrao": "meshy-biped",
+ "obs": "status: planejado (ainda não obtido) | local (arquivo na biblioteca). Movimentos do Meshy servem para qualquer personagem com rig do Meshy (mesmo esqueleto).",
+ "movimentos": {
+  "idle": {
+   "id": "idle",
+   "categoria": "locomocao",
+   "descricao": "parado respirando",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 0,
+    "key": "Idle",
+    "nome": "Idle"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Idle",
+   "esqueleto": "meshy-biped"
+  },
+  "walk": {
+   "id": "walk",
+   "categoria": "locomocao",
+   "descricao": "andar (vem grátis no rig do Meshy)",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_rig_gratis"
+   },
+   "arquivo": "clips/meshy-biped/walk.glb",
+   "clipe": "Armature|walking_man|baselayer",
+   "esqueleto": "meshy-biped"
+  },
+  "run": {
+   "id": "run",
+   "categoria": "locomocao",
+   "descricao": "correr (vem grátis no rig do Meshy)",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_rig_gratis"
+   },
+   "arquivo": "clips/meshy-biped/run.glb",
+   "clipe": "Armature|running|baselayer",
+   "esqueleto": "meshy-biped"
+  },
+  "walk_casual": {
+   "id": "walk_casual",
+   "categoria": "locomocao",
+   "descricao": "andar descontraído, no lugar",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 613,
+    "key": "Casual_Walk_inplace",
+    "nome": "Casual Walk"
+   }
+  },
+  "walk_confident": {
+   "id": "walk_confident",
+   "categoria": "locomocao",
+   "descricao": "andar confiante, no lugar",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 621,
+    "key": "Confident_Strut_inplace",
+    "nome": "Confident Strut"
+   }
+  },
+  "walk_backward": {
+   "id": "walk_backward",
+   "categoria": "locomocao",
+   "descricao": "andar de costas, no lugar",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 679,
+    "key": "Walk_Backward_inplace",
+    "nome": "Walk Backward"
+   }
+  },
+  "turn_left": {
+   "id": "turn_left",
+   "categoria": "locomocao",
+   "descricao": "virar à esquerda parado",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 576,
+    "key": "Idle_Turn_Left",
+    "nome": "Idle Turn Left"
+   }
+  },
+  "turn_right": {
+   "id": "turn_right",
+   "categoria": "locomocao",
+   "descricao": "virar à direita parado",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 586,
+    "key": "Idle_Turn_Right",
+    "nome": "Idle Turn Right"
+   }
+  },
+  "jump": {
+   "id": "jump",
+   "categoria": "locomocao",
+   "descricao": "pulo normal",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 466,
+    "key": "Regular_Jump",
+    "nome": "Regular Jump"
+   }
+  },
+  "wave": {
+   "id": "wave",
+   "categoria": "comunicacao",
+   "descricao": "aceno grande de olá",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 28,
+    "key": "Big_Wave_Hello",
+    "nome": "Big Wave Hello"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Big_Wave_Hello",
+   "esqueleto": "meshy-biped"
+  },
+  "talk": {
+   "id": "talk",
+   "categoria": "comunicacao",
+   "descricao": "falar com as mãos abertas",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 313,
+    "key": "Talk_with_Hands_Open",
+    "nome": "Talk with Hands Open"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Talk_with_Hands_Open",
+   "esqueleto": "meshy-biped"
+  },
+  "talk_passionate": {
+   "id": "talk_passionate",
+   "categoria": "comunicacao",
+   "descricao": "falar empolgado",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 308,
+    "key": "Talk_Passionately",
+    "nome": "Talk Passionately"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Talk_Passionately",
+   "esqueleto": "meshy-biped"
+  },
+  "listen": {
+   "id": "listen",
+   "categoria": "comunicacao",
+   "descricao": "ouvindo",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 47,
+    "key": "Listening_Gesture",
+    "nome": "Listening Gesture"
+   }
+  },
+  "nod_yes": {
+   "id": "nod_yes",
+   "categoria": "comunicacao",
+   "descricao": "gesto de concordar",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 25,
+    "key": "Agree_Gesture",
+    "nome": "Agree Gesture"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Agree_Gesture",
+   "esqueleto": "meshy-biped"
+  },
+  "shake_no": {
+   "id": "shake_no",
+   "categoria": "comunicacao",
+   "descricao": "dedo dizendo não",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 409,
+    "key": "Finger_Wag_No",
+    "nome": "Finger Wag No"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Finger_Wag_No",
+   "esqueleto": "meshy-biped"
+  },
+  "shrug": {
+   "id": "shrug",
+   "categoria": "comunicacao",
+   "descricao": "dar de ombros",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 317,
+    "key": "Shrug",
+    "nome": "Shrug"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Shrug",
+   "esqueleto": "meshy-biped"
+  },
+  "phone_talk": {
+   "id": "phone_talk",
+   "categoria": "comunicacao",
+   "descricao": "conversa ao telefone",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 312,
+    "key": "Phone_Conversation",
+    "nome": "Phone Conversation"
+   }
+  },
+  "call_over": {
+   "id": "call_over",
+   "categoria": "comunicacao",
+   "descricao": "chamar com a mão",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 29,
+    "key": "Call_Gesture",
+    "nome": "Call Gesture"
+   }
+  },
+  "present": {
+   "id": "present",
+   "categoria": "apresentacao",
+   "descricao": "apresentar com a mão direita aberta",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 314,
+    "key": "Talk_with_Right_Hand_Open",
+    "nome": "Talk with Right Hand Open"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Talk_with_Right_Hand_Open",
+   "esqueleto": "meshy-biped"
+  },
+  "bow": {
+   "id": "bow",
+   "categoria": "apresentacao",
+   "descricao": "reverência formal",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 41,
+    "key": "Formal_Bow",
+    "nome": "Formal Bow"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Formal_Bow",
+   "esqueleto": "meshy-biped"
+  },
+  "hand_on_hip": {
+   "id": "hand_on_hip",
+   "categoria": "apresentacao",
+   "descricao": "mão na cintura",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 315,
+    "key": "Hand_on_Hip_Gesture",
+    "nome": "Hand on Hip Gesture"
+   }
+  },
+  "heart_gesture": {
+   "id": "heart_gesture",
+   "categoria": "apresentacao",
+   "descricao": "coração com os braços",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 27,
+    "key": "Big_Heart_Gesture",
+    "nome": "Big Heart Gesture"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Big_Heart_Gesture",
+   "esqueleto": "meshy-biped"
+  },
+  "think": {
+   "id": "think",
+   "categoria": "emocoes",
+   "descricao": "coçar a cabeça pensando",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 36,
+    "key": "Confused_Scratch",
+    "nome": "Confused Scratch"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Confused_Scratch",
+   "esqueleto": "meshy-biped"
+  },
+  "surprise": {
+   "id": "surprise",
+   "categoria": "reacoes",
+   "descricao": "olhar em volta espantado",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 333,
+    "key": "Look_Around_Dumbfounded",
+    "nome": "Look Around Dumbfounded"
+   },
+   "arquivo": "clips/meshy-biped/gestos_1.glb",
+   "clipe": "Look_Around_Dumbfounded",
+   "esqueleto": "meshy-biped"
+  },
+  "angry": {
+   "id": "angry",
+   "categoria": "emocoes",
+   "descricao": "pisar forte com raiva",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 26,
+    "key": "Angry_Stomp",
+    "nome": "Angry Stomp"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Angry_Stomp",
+   "esqueleto": "meshy-biped"
+  },
+  "headache": {
+   "id": "headache",
+   "categoria": "emocoes",
+   "descricao": "dor de cabeça",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 316,
+    "key": "Headache_Relief",
+    "nome": "Headache Relief"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Headache_Relief",
+   "esqueleto": "meshy-biped"
+  },
+  "scheming": {
+   "id": "scheming",
+   "categoria": "emocoes",
+   "descricao": "esfregar as mãos tramando",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 318,
+    "key": "Scheming_Hand_Rub",
+    "nome": "Scheming Hand Rub"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Scheming_Hand_Rub",
+   "esqueleto": "meshy-biped"
+  },
+  "sad": {
+   "id": "sad",
+   "categoria": "emocoes",
+   "descricao": "triste (sem preset: text_to_motion ou procedural)",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "sem_preset"
+   }
+  },
+  "laugh": {
+   "id": "laugh",
+   "categoria": "emocoes",
+   "descricao": "rir (sem preset: text_to_motion)",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "sem_preset"
+   }
+  },
+  "celebrate": {
+   "id": "celebrate",
+   "categoria": "reacoes",
+   "descricao": "comemorar vitória",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 59,
+    "key": "Victory_Cheer",
+    "nome": "Victory Cheer"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Victory_Cheer",
+   "esqueleto": "meshy-biped"
+  },
+  "fist_pump": {
+   "id": "fist_pump",
+   "categoria": "reacoes",
+   "descricao": "soco no ar de vitória",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 403,
+    "key": "Victory_Fist_Pump",
+    "nome": "Victory Fist Pump"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Victory_Fist_Pump",
+   "esqueleto": "meshy-biped"
+  },
+  "cheer": {
+   "id": "cheer",
+   "categoria": "reacoes",
+   "descricao": "comemorar com as duas mãos para cima",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 298,
+    "key": "Cheer_with_Both_Hands_Up",
+    "nome": "Cheer with Both Hands Up"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Cheer_with_Both_Hands_Up",
+   "esqueleto": "meshy-biped"
+  },
+  "thumbs_up": {
+   "id": "thumbs_up",
+   "categoria": "reacoes",
+   "descricao": "joinha com meio agachamento",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 387,
+    "key": "Half_Squat_with_Thumb_Up",
+    "nome": "Half Squat with Thumb Up"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Half_Squat_with_Thumb_Up",
+   "esqueleto": "meshy-biped"
+  },
+  "jazz_hands": {
+   "id": "jazz_hands",
+   "categoria": "entretenimento",
+   "descricao": "mãos de jazz, no lugar",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 639,
+    "key": "Jazz_Hands_inplace",
+    "nome": "Jazz Hands"
+   }
+  },
+  "clap": {
+   "id": "clap",
+   "categoria": "reacoes",
+   "descricao": "aplaudir em pé (sem preset em pé; Sitting_Clap é sentado)",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "sem_preset"
+   }
+  },
+  "point_left": {
+   "id": "point_left",
+   "categoria": "apresentacao",
+   "descricao": "apontar à esquerda (procedural: articulações do braço)",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "sem_preset"
+   }
+  },
+  "point_right": {
+   "id": "point_right",
+   "categoria": "apresentacao",
+   "descricao": "apontar à direita (procedural)",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "sem_preset"
+   }
+  },
+  "point_up": {
+   "id": "point_up",
+   "categoria": "apresentacao",
+   "descricao": "apontar para cima (procedural)",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "sem_preset"
+   }
+  },
+  "point_down": {
+   "id": "point_down",
+   "categoria": "apresentacao",
+   "descricao": "apontar para baixo (procedural)",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "sem_preset"
+   }
+  },
+  "sit": {
+   "id": "sit",
+   "categoria": "interacao",
+   "descricao": "sentar (em pé para sentado)",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 57,
+    "key": "Stand_to_Sit_Transition_M",
+    "nome": "Stand to Sit Transition Male"
+   }
+  },
+  "sit_idle": {
+   "id": "sit_idle",
+   "categoria": "interacao",
+   "descricao": "sentado parado",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 33,
+    "key": "Chair_Sit_Idle_M",
+    "nome": "Chair Sit Idle Male"
+   }
+  },
+  "stand_up": {
+   "id": "stand_up",
+   "categoria": "interacao",
+   "descricao": "levantar (sentado para em pé)",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 53,
+    "key": "Sit_to_Stand_Transition_M",
+    "nome": "Sit to Stand Transition Male"
+   }
+  },
+  "pick_up": {
+   "id": "pick_up",
+   "categoria": "interacao",
+   "descricao": "abaixar e pegar algo",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 276,
+    "key": "Male_Bend_Over_Pick_Up",
+    "nome": "Male Bend Over Pick Up"
+   }
+  },
+  "open_door": {
+   "id": "open_door",
+   "categoria": "interacao",
+   "descricao": "abrir porta",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 285,
+    "key": "open_door",
+    "nome": "Open Door"
+   }
+  },
+  "drink": {
+   "id": "drink",
+   "categoria": "interacao",
+   "descricao": "beber em pé",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 342,
+    "key": "Stand_and_Drink",
+    "nome": "Stand and Drink"
+   }
+  },
+  "push": {
+   "id": "push",
+   "categoria": "interacao",
+   "descricao": "dar um passo e empurrar",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 259,
+    "key": "Step_Forward_and_Push",
+    "nome": "Step Forward and Push"
+   }
+  },
+  "dance": {
+   "id": "dance",
+   "categoria": "entretenimento",
+   "descricao": "dança engraçada 1",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 22,
+    "key": "FunnyDancing_01",
+    "nome": "Funny Dancing 1"
+   }
+  },
+  "dance_hiphop": {
+   "id": "dance_hiphop",
+   "categoria": "entretenimento",
+   "descricao": "hip hop",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 591,
+    "key": "Hip_Hop_Dance",
+    "nome": "Hip Hop Dance"
+   }
+  },
+  "happy_jump": {
+   "id": "happy_jump",
+   "categoria": "entretenimento",
+   "descricao": "pulo de alegria",
+   "status": "planejado",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 61,
+    "key": "happy_jump_m",
+    "nome": "Happy Jump Male"
+   }
+  },
+  "happy_sway": {
+   "id": "happy_sway",
+   "categoria": "entretenimento",
+   "descricao": "balançar feliz",
+   "status": "local",
+   "fonte": {
+    "tipo": "meshy_preset",
+    "action_id": 415,
+    "key": "Happy_Sway_Standing",
+    "nome": "Happy Sway Standing"
+   },
+   "arquivo": "clips/meshy-biped/gestos_2.glb",
+   "clipe": "Happy_Sway_Standing",
+   "esqueleto": "meshy-biped"
+  }
+ }
+}

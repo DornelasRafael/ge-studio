@@ -1,0 +1,31 @@
+{
+ "objetivo": "Pessoa nova para a cena 1 do Motion Edit YT, na pose do estilo",
+ "contexto": "Frase 1: \"Essa ideia que você quase descartou\". A pessoa aparece na poltrona com o notebook enquanto a câmera faz zoom de saída.",
+ "estilo_global": "Fotografia de estúdio limpa, luz suave lateral, tons neutros; a cena 1 vira P&B na edição. Sem texto, logo ou marca d'água.",
+ "proporcao_final": "9:16 (1080x1920)",
+ "referencias": [
+  {"arquivo": "C:/GE_Studio/01-projetos/<projeto>/hf/refs/poltrona_ref.jpg", "nome": "poltrona_ref.jpg", "finalidade": "pose e enquadramento (a pessoa deve ser outra)"}
+ ],
+ "ativos": [
+  {
+   "id": "c01-poltrona",
+   "cena": "c1",
+   "destino": "cena 1, sentada na poltrona durante o zoom de saída",
+   "filename": "poltrona.png",
+   "formato": "PNG",
+   "proporcao": "1:1",
+   "min_w": 1024,
+   "min_h": 1024,
+   "transparent": true,
+   "pose": "sentada numa poltrona, corpo inteiro, 3/4, notebook no colo, pernas cruzadas como na referência",
+   "iluminacao": "luz suave de estúdio, lateral, sombras leves",
+   "personagem": "pessoa adulta completamente diferente da referência; roupa casual elegante",
+   "proibidos": "texto, logo, marca d'água, a mesma pessoa da referência, fundo (o fundo deve ser transparente)",
+   "continuidade": "nenhuma outra imagem neste lote",
+   "references": ["poltrona_ref.jpg"],
+   "criterios": ["PNG com fundo transparente de verdade", "corpo inteiro e poltrona inteira no quadro", "mesma pose e enquadramento da referência", "pessoa diferente da referência"],
+   "import_to": "hf/out/poltrona.png",
+   "required": true
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+[
+  {"palavra": "Sabe", "ini": 0.15, "fim": 0.45},
+  {"palavra": "por", "ini": 0.5, "fim": 0.65},
+  {"palavra": "quê?", "ini": 0.7, "fim": 1.05},
+  {"palavra": "Ação,", "ini": 1.3, "fim": 1.6},
+  {"palavra": "coração,", "ini": 1.65, "fim": 2.1},
+  {"palavra": "pé", "ini": 2.15, "fim": 2.3},
+  {"palavra": "de", "ini": 2.32, "fim": 2.4},
+  {"palavra": "café!", "ini": 2.45, "fim": 2.8}
+]

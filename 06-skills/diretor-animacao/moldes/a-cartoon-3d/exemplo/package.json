@@ -1,0 +1,11 @@
+{
+  "name": "exemplo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "motor": "node \"C:\\GE_Studio\\06-skills\\diretor-animacao\\moldes\\a-cartoon-3d\\build.mjs\" --projeto .",
+    "dev": "npx --yes hyperframes@0.10.6 preview",
+    "check": "npx --yes hyperframes@0.10.6 check",
+    "render": "npx --yes hyperframes@0.10.6 render"
+  }
+}

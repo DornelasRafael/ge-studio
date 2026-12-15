@@ -1,0 +1,130 @@
+{
+  "video": "Tendencia Esportiva",
+  "perfil": "reels",
+  "brutos": "bruto",
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "motion-mapa": "concluido",
+    "assets": "concluido",
+    "motion-render": "concluido",
+    "camera": "concluido",
+    "sfx": "concluido",
+    "entrega": "concluido"
+  },
+  "pendencias": [
+    "XML final_v03 nao testado no Premiere"
+  ],
+  "alertas": [
+    "fps misto: 6 clipes a 30 e 3 a 60",
+    "ordem da fala = ordem dos nomes (2387 a 2405); 2387 e 2388 foram gravados por último, não ordenar pela data",
+    "legenda: escrever \"Vocês já repararam\" e \"leveza\""
+  ],
+  "motion_mapa": {
+    "versao": "01",
+    "arquivo": "_CLAUDE/motion/mapa_v01.md",
+    "itens": "_CLAUDE/motion/mapa_v01.json",
+    "fala": "_CLAUDE/motion/fala_sequencia.txt"
+  },
+  "assets": {
+    "pasta": "pecas",
+    "folha": "pecas/folha_assets_v01.png"
+  },
+  "motion_render": {
+    "versao": "v01",
+    "ferramenta": "Remotion 4.0.548 (@remotion/cli 4.0.548, React 19.2.0), projeto em remotion/ (node_modules fora do Git)",
+    "base": "_CLAUDE/motion/render_base_v01.json",
+    "logo_partes": "pecas/a02_logo_ge_partes.svg",
+    "renders": "out/motion_v01/",
+    "itens": {
+      "mo01": {
+        "arquivo": "out/motion_v01/Tendencia_Esportiva_mo01_v01.mov",
+        "trilha": "V4",
+        "ini": 0,
+        "dur": 214,
+        "saida": "para cima"
+      },
+      "mo02": {
+        "arquivo": "out/motion_v01/Tendencia_Esportiva_mo02_v01.mp4",
+        "trilha": "V3",
+        "ini": 329,
+        "dur": 153,
+        "saida": "speed ramp para a esquerda"
+      },
+      "mo03": {
+        "arquivo": "out/motion_v01/Tendencia_Esportiva_mo03_v01.mov",
+        "trilha": "V3",
+        "ini": 562,
+        "dur": 158,
+        "saida": "encolhe e abre para o rosto (com alfa nas pontas)"
+      },
+      "mo04": {
+        "arquivo": "out/motion_v01/Tendencia_Esportiva_mo04_v01.mov",
+        "trilha": "V4",
+        "ini": 720,
+        "dur": 105,
+        "saida": "para cima"
+      },
+      "mo05": {
+        "arquivo": "out/motion_v01/Tendencia_Esportiva_mo05_v01.mov",
+        "trilha": "V4",
+        "ini": 1041,
+        "dur": 262,
+        "saida": "para cima"
+      },
+      "mo06": {
+        "arquivo": "out/motion_v01/Tendencia_Esportiva_mo06_v01.mov",
+        "trilha": "V4",
+        "ini": 1435,
+        "dur": 153,
+        "saida": "para cima"
+      },
+      "mo07": {
+        "arquivo": "out/motion_v01/Tendencia_Esportiva_mo07_v01.mp4",
+        "trilha": "V3",
+        "ini": 1588,
+        "dur": 150,
+        "saida": "fim do video"
+      },
+      "lg01": {
+        "arquivo": "out/motion_v01/Tendencia_Esportiva_lg01_v01.mov",
+        "trilha": "V5",
+        "ini": 0,
+        "dur": 1588,
+        "centro_y": 1190
+      }
+    },
+    "xml": "out/Tendencia_Esportiva_motion_v01.xml",
+    "eventos_som": "_CLAUDE/motion/eventos_som_v01.json",
+    "total_quadros": 1738,
+    "obs": "rascunho montado pelo ffmpeg (05-ferramentas/edicao/scripts/motion_render.py) a partir dos renders; base dos cortes em 540x960 ampliada"
+  },
+  "camera": {
+    "versao": "v01",
+    "plano": "_CLAUDE/camera/plano_v01.json",
+    "curva": "_CLAUDE/camera/curva_v01.json",
+    "rostos": "_CLAUDE/camera/rostos.json",
+    "intermediario": "apagado depois do render (2,2 GB; refazer com camera.py render <pasta> v01, ~3 min)",
+    "script": "05-ferramentas/edicao/scripts/camera.py",
+    "obs": "concluída por delegação da pessoa em 02/12/2026 (sem parada para aprovação)"
+  },
+  "sfx": {
+    "versao": "v06",
+    "plano": "_CLAUDE/som/plano_sfx_v06.json",
+    "pasta": "_CLAUDE/som/v06",
+    "sons": "pecas/sfx_v06",
+    "trilha": "02-biblioteca/trilhas/free-uplifting-music-seth-makes-sounds-ed5e37e7.mp3 (CC0, sem crédito)",
+    "script": "05-ferramentas/edicao/scripts/sfx.py",
+    "obs": "concluída por delegação da pessoa em 02/12/2026"
+  },
+  "entrega": {
+    "versao": "v4",
+    "mp4": "out/Tendencia_Esportiva-v4.mp4",
+    "xml": "out/Tendencia_Esportiva_final_v03.xml",
+    "xml_testado": false,
+    "cor": "correção leve (cor_antes_depois.png) só na gravação; Rec.709 limitado",
+    "script": "05-ferramentas/edicao/scripts/entrega.py",
+    "obs": "v4 aprovada em 02/12/2026; XML v03 com o som v06; versoes antigas apagadas a pedido"
+  }
+}

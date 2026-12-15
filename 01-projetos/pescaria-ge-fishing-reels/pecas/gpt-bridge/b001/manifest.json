@@ -1,0 +1,193 @@
+{
+ "version": 4,
+ "project_id": "pescaria-ge-fishing-reels",
+ "batch_id": "b001",
+ "status": "CONCLUIDO",
+ "criado_em": "2026-11-27T09:58:40",
+ "origem_pedido": "C:\\GE_Studio\\01-projetos\\pescaria-ge-fishing-reels\\pecas\\gpt-bridge\\pedido-b001.json",
+ "revisoes": 1,
+ "assets": [
+  {
+   "id": "c1-agua",
+   "type": "image",
+   "filename": "c1-agua.png",
+   "required": true,
+   "transparent": false,
+   "min_w": 1024,
+   "min_h": 1536,
+   "references": [
+    "referencias/ig-pesca-real.jpg"
+   ],
+   "delivery": "entrega/c1-agua.png",
+   "import_to": "pecas/gpt/c1-agua.png",
+   "status": "VALIDADO",
+   "tecnico": "ok",
+   "conteudo": "ok",
+   "historico": [
+    "2026-11-27T09:58:40 criado",
+    "2026-11-27T11:31:48 validação técnica: ok",
+    "2026-11-27T11:33:20 validação técnica: ok",
+    "2026-11-27T11:33:21 conteúdo: ok",
+    "2026-11-27T11:33:21 importado em pecas/gpt/c1-agua.png"
+   ],
+   "motivo": null,
+   "arquivo_info": {
+    "formato": "PNG",
+    "largura": 1024,
+    "altura": 1536,
+    "modo": "RGB",
+    "sha256": "a98152f4f37c6c6b3139b9442e29521ca20dddd5c743d22bc9f7c5419eba7c1a"
+   },
+   "importado_em": "2026-11-27T11:33:21",
+   "importado_sha256": "a98152f4f37c6c6b3139b9442e29521ca20dddd5c743d22bc9f7c5419eba7c1a"
+  },
+  {
+   "id": "c1-tucunare",
+   "type": "image",
+   "filename": "c1-tucunare.png",
+   "required": true,
+   "transparent": true,
+   "min_w": 1024,
+   "min_h": 1024,
+   "references": [
+    "referencias/camisa-tucunare-preto-verde.png"
+   ],
+   "delivery": "entrega/c1-tucunare.png",
+   "import_to": "pecas/gpt/c1-tucunare.png",
+   "status": "VALIDADO",
+   "tecnico": "ok",
+   "conteudo": "ok",
+   "historico": [
+    "2026-11-27T09:58:40 criado",
+    "2026-11-27T11:33:20 validação técnica: ok",
+    "2026-11-27T11:33:21 conteúdo: ok",
+    "2026-11-27T11:33:21 importado em pecas/gpt/c1-tucunare.png"
+   ],
+   "motivo": null,
+   "arquivo_info": {
+    "formato": "PNG",
+    "largura": 1254,
+    "altura": 1254,
+    "modo": "RGBA",
+    "sha256": "c06dbcbbb8eada57e2932e97528b20177675953f2c6e479a03cb397fc31edb4d",
+    "alfa_transparente": 0.6364,
+    "alfa_opaco": 0.3544
+   },
+   "importado_em": "2026-11-27T11:33:21",
+   "importado_sha256": "c06dbcbbb8eada57e2932e97528b20177675953f2c6e479a03cb397fc31edb4d"
+  },
+  {
+   "id": "c5-rio-fundo",
+   "type": "image",
+   "filename": "c5-rio-fundo.png",
+   "required": true,
+   "transparent": false,
+   "min_w": 1024,
+   "min_h": 1536,
+   "references": [
+    "referencias/ig-pesca-real.jpg"
+   ],
+   "delivery": "entrega/c5-rio-fundo.png",
+   "import_to": "pecas/gpt/c5-rio-fundo.png",
+   "status": "VALIDADO",
+   "tecnico": "ok",
+   "conteudo": "ok",
+   "historico": [
+    "2026-11-27T09:58:40 criado",
+    "2026-11-27T11:31:48 validação técnica: ok",
+    "2026-11-27T11:33:21 validação técnica: ok",
+    "2026-11-27T11:33:21 conteúdo: ok",
+    "2026-11-27T11:33:21 importado em pecas/gpt/c5-rio-fundo.png"
+   ],
+   "motivo": null,
+   "arquivo_info": {
+    "formato": "PNG",
+    "largura": 1024,
+    "altura": 1536,
+    "modo": "RGB",
+    "sha256": "47ca80263c65d30223416d79e6e669d900f7d109166edd64bedb4c2ae24ebf58"
+   },
+   "importado_em": "2026-11-27T11:33:21",
+   "importado_sha256": "47ca80263c65d30223416d79e6e669d900f7d109166edd64bedb4c2ae24ebf58"
+  },
+  {
+   "id": "c5-pescador",
+   "type": "image",
+   "filename": "c5-pescador.png",
+   "required": true,
+   "transparent": true,
+   "min_w": 1024,
+   "min_h": 1536,
+   "references": [
+    "referencias/camisa-tucunare-preto-verde.png",
+    "referencias/ig-camisa-vestida.jpg"
+   ],
+   "delivery": "entrega/c5-pescador.png",
+   "import_to": "pecas/gpt/c5-pescador.png",
+   "status": "VALIDADO",
+   "tecnico": "ok",
+   "conteudo": "ok",
+   "historico": [
+    "2026-11-27T09:58:40 criado",
+    "2026-11-27T11:31:48 validação técnica: ok",
+    "2026-11-27T11:33:21 validação técnica: ok",
+    "2026-11-27T11:33:21 conteúdo: reprovado: Estampa diferente do mockup camisa-tucunare-preto-verde.png (FRENTE): no mockup o corpo é PRETO em cima com degradê para VERDE na metade de baixo, e o tucunaré pintado SOBE NA VERTICAL com a boca para cima, saindo de baixo; na imagem o corpo ficou quase todo preto com riscos verdes diagonais e o peixe ficou deitado na horizontal. Também veio um brilho laranja/verde semitransparente em volta da pessoa: o fundo precisa ser 100% transparente (ou liso branco, para recorte local).",
+    "2026-11-27T11:46:13 pedido de revisão r1: Estampa diferente do mockup camisa-tucunare-preto-verde.png (FRENTE): no mockup o corpo é PRETO em cima com degradê para VERDE na metade de baixo, e o tucunaré pintado SOBE NA VERTICAL com a boca para cima, saindo de baixo; na imagem o corpo ficou quase todo preto com riscos verdes diagonais e o peixe ficou deitado na horizontal. Também veio um brilho laranja/verde semitransparente em volta da pessoa: o fundo precisa ser 100% transparente (ou liso branco, para recorte local).",
+    "2026-11-27T12:03:00 validação técnica: ok",
+    "2026-11-27T12:03:00 conteúdo: ok",
+    "2026-11-27T12:03:00 importado em pecas/gpt/c5-pescador.png"
+   ],
+   "motivo": null,
+   "arquivo_info": {
+    "formato": "PNG",
+    "largura": 1024,
+    "altura": 1536,
+    "modo": "RGBA",
+    "sha256": "179fce4f833a5dc31135ff476e5cf4a96387df8cbd23dbc9f5bbcfe80d58d810",
+    "alfa_transparente": 0.5553,
+    "alfa_opaco": 0.434
+   },
+   "importado_em": "2026-11-27T12:03:00",
+   "importado_sha256": "179fce4f833a5dc31135ff476e5cf4a96387df8cbd23dbc9f5bbcfe80d58d810"
+  },
+  {
+   "id": "c6-grupo",
+   "type": "image",
+   "filename": "c6-grupo.png",
+   "required": true,
+   "transparent": false,
+   "min_w": 1024,
+   "min_h": 1536,
+   "references": [
+    "referencias/camisa-peixe-amarelo-preto.png",
+    "referencias/ig-camisa-vestida.jpg",
+    "referencias/ig-pesca-real.jpg"
+   ],
+   "delivery": "entrega/c6-grupo.png",
+   "import_to": "pecas/gpt/c6-grupo.png",
+   "status": "VALIDADO",
+   "tecnico": "ok",
+   "conteudo": "ok",
+   "historico": [
+    "2026-11-27T09:58:40 criado",
+    "2026-11-27T11:31:48 validação técnica: ok",
+    "2026-11-27T11:33:21 validação técnica: ok",
+    "2026-11-27T11:44:43 conteúdo: ok",
+    "2026-11-27T11:44:43 importado em pecas/gpt/c6-grupo.png"
+   ],
+   "motivo": null,
+   "arquivo_info": {
+    "formato": "PNG",
+    "largura": 1024,
+    "altura": 1536,
+    "modo": "RGB",
+    "sha256": "5e0b34be4db8ac461c5888943f27a365b594fbccd13ff254f95019b15ea54a9f"
+   },
+   "importado_em": "2026-11-27T11:44:43",
+   "importado_sha256": "5e0b34be4db8ac461c5888943f27a365b594fbccd13ff254f95019b15ea54a9f"
+  }
+ ],
+ "atualizado_em": "2026-11-27T12:03:00",
+ "relatorio_gpt": true,
+ "ignorados": []
+}

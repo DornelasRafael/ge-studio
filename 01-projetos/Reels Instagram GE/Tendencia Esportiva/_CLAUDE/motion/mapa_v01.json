@@ -1,0 +1,104 @@
+{
+ "versao": "01",
+ "base_cortes": "02",
+ "fps": 30,
+ "itens": [
+  {
+   "id": "lg01",
+   "inicio": 0.0,
+   "fim": 52.933,
+   "formato": "legenda",
+   "status": "proposto"
+  },
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 7.133,
+   "formato": "sobreposicao_topo",
+   "status": "proposto",
+   "gatilhos": {
+    "ano": 2.333,
+    "tendencia": 3.033,
+    "nunca": 5.6,
+    "moda": 6.567
+   }
+  },
+  {
+   "id": "cam_vem_ca",
+   "inicio": 9.567,
+   "fim": 10.967,
+   "formato": "camera",
+   "status": "proposto"
+  },
+  {
+   "id": "mo02",
+   "inicio": 10.967,
+   "fim": 16.067,
+   "formato": "tela_cheia",
+   "status": "proposto",
+   "gatilhos": {
+    "quadras": 13.4,
+    "rua": 14.4,
+    "moda": 15.433
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 18.733,
+   "fim": 24.0,
+   "formato": "tela_cheia",
+   "status": "proposto",
+   "gatilhos": {
+    "tecidos": 18.733,
+    "dry fit": 19.367,
+    "absorcao": 22.5
+   }
+  },
+  {
+   "id": "mo04",
+   "inicio": 24.0,
+   "fim": 27.5,
+   "formato": "sobreposicao_topo",
+   "status": "proposto",
+   "gatilhos": {
+    "leveza": 24.2,
+    "conforto": 24.7,
+    "liberdade": 25.9
+   }
+  },
+  {
+   "id": "mo05",
+   "inicio": 34.7,
+   "fim": 43.433,
+   "formato": "sobreposicao_topo",
+   "status": "proposto",
+   "gatilhos": {
+    "peca": 34.7,
+    "tendencias": 38.067,
+    "estilo": 39.867,
+    "conforto": 40.5,
+    "personalidade": 41.2,
+    "sempre": 42.467
+   }
+  },
+  {
+   "id": "mo06",
+   "inicio": 47.833,
+   "fim": 52.933,
+   "formato": "sobreposicao_topo",
+   "status": "proposto",
+   "gatilhos": {
+    "gostou": 47.833,
+    "comentarios": 49.9
+   }
+  },
+  {
+   "id": "mo07",
+   "inicio": 52.933,
+   "fim": 57.933,
+   "formato": "tela_cheia_apos_fala",
+   "status": "proposto",
+   "obs": "aumenta o video em ~5 s; precisa de ok"
+  }
+ ]
+}

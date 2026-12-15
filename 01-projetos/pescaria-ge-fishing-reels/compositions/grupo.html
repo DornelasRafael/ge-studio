@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #04101f; }
+    #gr-cena, #gr-tudo { position: absolute; inset: 0; }
+    #gr-cam { position: absolute; inset: 0; transform-origin: 540px 1300px; }
+    #gr-foto { position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #gr-topo { position: absolute; left: 0; right: 0; top: 0; height: 860px;
+      background: linear-gradient(to bottom, rgba(10,38,71,0.88) 0%, rgba(10,38,71,0.55) 50%, rgba(10,38,71,0) 100%); }
+    .gr-linha { position: absolute; left: 0; width: 1080px; text-align: center; font-family: 'League Gothic', sans-serif; line-height: 1;
+      text-transform: uppercase; color: #fff; text-shadow: 0 8px 26px rgba(0,0,0,0.5); }
+    .gr-linha span { display: inline-block; margin: 0 10px; }
+    #gr-t1 { top: 300px; font-size: 118px; letter-spacing: 2px; }
+    #gr-t2 { top: 404px; font-size: 250px; letter-spacing: 4px; color: #85C107; }
+    #gr-flash { position: absolute; inset: 0; background: radial-gradient(90% 60% at 80% 40%, #fff6e0 0%, #ffd9a0 60%, #ffb870 100%); }
+  </style>
+  <div id="root" data-composition-id="grupo" data-width="1080" data-height="1920">
+    <div id="gr-cena" class="clip" data-start="0" data-duration="2.05" data-track-index="0" data-layout-allow-overflow data-layout-allow-overlap>
+     <div id="gr-tudo">
+      <div id="gr-cam"><img id="gr-foto" src="assets/img/grupo.jpg" alt="" /></div>
+      <div id="gr-topo"></div>
+      <div id="gr-t1" class="gr-linha"><span>Vista</span><span>sua</span></div>
+      <div id="gr-t2" class="gr-linha"><span id="gr-turma">Turma</span></div>
+     </div>
+      <div id="gr-flash"></div>
+    </div>
+  </div>
+  <script>
+    // Cena 6 (11,20–13,25 s): a turma inteira com a camisa amarela; a câmera abre (revela todos). "VISTA SUA TURMA".
+    // Tempos locais: "vestir" ~0,3 · "turma" ~0,85 · "inteira" ~1,3.
+    const DUR = 2.05;
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#gr-flash', { opacity: 0.92 }, { opacity: 0, duration: 0.32, ease: 'power2.out' }, 0);
+    tl.fromTo('#gr-cam', { scale: 1.16 }, { scale: 1.0, duration: DUR, ease: 'power2.out' }, 0);
+    tl.from('#gr-t1 span', { y: 50, opacity: 0, duration: 0.28, ease: 'power3.out', stagger: 0.09 }, 0.2);
+    tl.fromTo('#gr-turma', { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.26, ease: 'back.out(2.2)' }, 0.8);
+    tl.to('#gr-tudo', { x: -1300, duration: 0.17, ease: 'power3.in' }, DUR - 0.17);
+    window.__timelines['grupo'] = tl;
+  </script>
+</template>

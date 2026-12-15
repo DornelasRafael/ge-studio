@@ -1,0 +1,114 @@
+{
+ "_sobre": "Tempo da narração aprovada (ideias-narracao, voz Charon), alinhada pelo WhisperX. Os quadros de texto dos geradores estão nesta linha do tempo; tempo.py leva a fala nova até ela (TW).",
+ "dur": 13.92,
+ "frases": [
+  [
+   0.28,
+   2.38
+  ],
+  [
+   2.84,
+   4.23
+  ],
+  [
+   5.21,
+   5.85
+  ],
+  [
+   6.55,
+   7.55
+  ],
+  [
+   8.11,
+   9.31
+  ],
+  [
+   10.03,
+   11.68
+  ],
+  [
+   12.36,
+   13.4
+  ]
+ ],
+ "ancoras": {
+  "c1.linha2": 1.02,
+  "c1.etiqueta": 1.44,
+  "c1.palavra": 1.84,
+  "c2.linha1": 2.84,
+  "c2.caixa": 3.19,
+  "c2.linha3": 3.65,
+  "c2.caixa2": 4.07,
+  "c3.linha1": 5.43,
+  "c3.palavra": 5.55,
+  "c5.manuscrita": 8.11,
+  "c5.palavra": 8.99,
+  "c6.palavra": 11.24,
+  "c7.linha1": 12.36,
+  "c7.palavra": 13.14
+ },
+ "c4_palavras": [
+  6.55,
+  6.81,
+  6.87,
+  7.19
+ ],
+ "c6_palavras": [
+  10.03,
+  10.38,
+  10.57,
+  10.8,
+  11.0,
+  11.16
+ ],
+ "transicoes": {
+  "_sobre": "quadros da referência tocados 1:1; o fim de cada uma cai no começo da frase seguinte + delta (s)",
+  "t2": [
+   44,
+   63,
+   1,
+   0.1433
+  ],
+  "t3": [
+   92,
+   100,
+   2,
+   0.0233
+  ],
+  "t4": [
+   117,
+   125,
+   3,
+   0.0333
+  ],
+  "t5": [
+   155,
+   168,
+   4,
+   0.0067
+  ],
+  "t6": [
+   186,
+   192.5,
+   5,
+   -0.08
+  ],
+  "t7": [
+   229,
+   246,
+   6,
+   0.1367
+  ]
+ },
+ "pausas": [
+  0.46,
+  0.98,
+  0.7,
+  0.56,
+  0.72,
+  0.68
+ ],
+ "entrada": 0.28,
+ "cauda": 0.52,
+ "ref_fim": 269
+}

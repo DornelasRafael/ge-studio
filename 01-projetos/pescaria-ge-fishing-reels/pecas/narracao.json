@@ -1,0 +1,64 @@
+{
+ "data": "2026-11-27T09:57:29",
+ "texto": "Pra quem vive a pescaria de verdade, a Gê É Fishing criou a camisa certa. Estampa total, gola alta com zíper, feita pra acompanhar você do amanhecer ao último lance e vestir a sua turma inteira. Com a marca do seu grupo. Vem pra maior, vem pra melhor, vem pra Gê É!",
+ "entrada": "C:\\GE_Studio\\01-projetos\\pescaria-ge-fishing-reels\\pecas\\roteiro-voz.txt",
+ "saida": "C:\\GE_Studio\\01-projetos\\pescaria-ge-fishing-reels\\pecas\\narracao.wav",
+ "motor": "edge-tts",
+ "voz": "pt-BR-AntonioNeural",
+ "velocidade": "+0%",
+ "pausa": "0.35",
+ "tecnico": {
+  "duracao_s": 17.953,
+  "codec": "pcm_s16le",
+  "sample_rate": "24000",
+  "canais": 1,
+  "volume_max_db": -4.4,
+  "volume_medio_db": -20.6,
+  "ok": true
+ },
+ "whisper": {
+  "ouvido": "Para quem vive a pescaria de verdade, a GF-Fiche criou a camisa certa. Estampa total, gola alta com zíper. Feita para acompanhar você do amanhecer ao último lance e vestir a sua turma inteira com a marca do seu grupo. Vem para maior, vem para melhor, vem para GE.",
+  "palavras_esperadas": 52,
+  "palavras_ouvidas": 50,
+  "semelhanca": 0.843,
+  "diferencas": [
+   {
+    "tipo": "replace",
+    "esperado": "pra",
+    "ouvido": "para"
+   },
+   {
+    "tipo": "replace",
+    "esperado": "ge e fishing",
+    "ouvido": "gf fiche"
+   },
+   {
+    "tipo": "replace",
+    "esperado": "pra",
+    "ouvido": "para"
+   },
+   {
+    "tipo": "replace",
+    "esperado": "pra",
+    "ouvido": "para"
+   },
+   {
+    "tipo": "replace",
+    "esperado": "pra",
+    "ouvido": "para"
+   },
+   {
+    "tipo": "replace",
+    "esperado": "pra",
+    "ouvido": "para"
+   },
+   {
+    "tipo": "delete",
+    "esperado": "e",
+    "ouvido": ""
+   }
+  ]
+ },
+ "situacao": "conferir",
+ "aviso": "edge-tts: o texto foi enviado à Microsoft; termos de uso comercial da voz não confirmados."
+}

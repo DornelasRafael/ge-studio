@@ -1,0 +1,42 @@
+voz (RMS nos trechos de fala): -23.7 dB; mix bruto -20.70 LUFS -> ganho +7.20 dB
+mix final: -14.00 LUFS integrado, pico -1.40 dBFS (limitador -1,5 dBFS)
+trilha: free-uplifting-music-seth-makes-sounds-ed5e37e7.mp3 a 14 dB abaixo da voz na fala e 5 dB na cauda (mo07)
+cauda sem fala: efeitos+trilha no máximo -21.8 dB x média da fala -23.7 dB
+efeitos acima da voz (-3 dB de folga): sfx04: efeito -33.4 dB x voz -35.3 dB (fala)
+
+sfx01 q    0 pop.mp3              inicio -13 dB da voz (ganho -17.7) mo01: camisa bate e assenta (pop mais grave)
+sfx02 q  168 click.mp3            inicio -14 dB da voz (ganho -10.6) mo01: placar trava em 2026
+sfx03 q  202 impact-bass-1.mp3    inicio -10 dB da voz (ganho -29.8) mo01: carimbo NUNCA SAI DE MODA (maior impacto: ápice do gancho)
+sfx04 q  214 whoosh-short.mp3     pico   -18 dB da voz (ganho -26.3) mo01 sai para cima + cam02 chega de baixo
+sfx05 q  287 impact-bass-2.mp3    pico   -15 dB da voz (ganho -35.8) cam03: punch em "vem cá" (só a batida, sem o crescendo)
+sfx06 q  329 whoosh-cinematic.mp3 pico   -13 dB da voz (ganho -27.0) cam05 acelera para o rosto e o mo02 chega em movimento
+sfx07 q  402 key-press.mp3        inicio -18 dB da voz (ganho -3.7) mo02: QUADRA acende
+sfx08 q  432 ping.mp3             inicio -17 dB da voz (ganho -14.3) mo02: placa RUA balança
+sfx09 q  465 sparkle.mp3          inicio -16 dB da voz (ganho -28.4) mo02: neon MODA acende
+sfx10 q  481 whoosh-short.mp3     pico   -13 dB da voz (ganho -21.7) mo02 speed ramp para a esquerda + cam06 chega da direita (mais grave)
+sfx11 q  593 riser.mp3            pico   -15 dB da voz (ganho -32.2) mo03: mergulho na malha (riser corta no pico)
+sfx12 q  602 pop.mp3              inicio -15 dB da voz (ganho -19.0) mo03: etiqueta DRY FIT
+sfx13 q  682 pop.mp3              inicio -20 dB da voz (ganho -22.2) mo03: gota 1 (pop agudo)
+sfx14 q  688 pop.mp3              inicio -20 dB da voz (ganho -21.7) mo03: gota 2 (pop agudo)
+sfx15 q  694 pop.mp3              inicio -20 dB da voz (ganho -22.8) mo03: gota 3 (pop agudo)
+sfx16 q  719 whoosh-short.mp3     pico   -16 dB da voz (ganho -23.5) mo03 sai abrindo para o rosto (whoosh invertido)
+sfx17 q  726 click.mp3            inicio -17 dB da voz (ganho -13.6) mo04: LEVEZA
+sfx18 q  741 key-press.mp3        inicio -17 dB da voz (ganho -3.1) mo04: CONFORTO
+sfx19 q  777 click.mp3            inicio -17 dB da voz (ganho -12.7) mo04: LIBERDADE
+sfx20 q  825 whoosh-short.mp3     pico   -14 dB da voz (ganho -21.9) mo04 sai para cima + cam10 chega de baixo
+sfx21 q 1041 impact-bass-1.mp3    inicio -15 dB da voz (ganho -34.8) mo05: camisa volta e bate (mais abafado)
+sfx22 q 1049 key-press.mp3        inicio -18 dB da voz (ganho -3.7) mo05: placar vira HOJE
+sfx23 q 1196 click.mp3            inicio -17 dB da voz (ganho -13.6) mo05: trava ESTILO
+sfx24 q 1215 click.mp3            inicio -17 dB da voz (ganho -13.7) mo05: trava CONFORTO
+sfx25 q 1236 click.mp3            inicio -17 dB da voz (ganho -13.7) mo05: trava PERSONALIDADE
+sfx26 q 1279 impact-bass-2.mp3    pico   -12 dB da voz (ganho -32.8) mo05: carimbo SEMPRE NA MODA
+sfx27 q 1303 whoosh-short.mp3     pico   -14 dB da voz (ganho -22.3) mo05 sai para cima + cam14 chega de baixo
+sfx28 q 1435 pop.mp3              inicio -15 dB da voz (ganho -19.0) mo06: camisa entra
+sfx29 q 1515 typing.mp3           inicio -19 dB da voz (ganho -10.7) mo06: digitação "qual o próximo tema?"
+sfx30 q 1545 ping.mp3             inicio -18 dB da voz (ganho -12.1) mo06: coração estala
+sfx31 q 1590 whoosh-cinematic.mp3 pico   -12 dB da voz (ganho -26.0) mo07: listras sobem (assinatura)
+sfx32 q 1638 impact-bass-1.mp3    inicio -11 dB da voz (ganho -30.8) mo07: mão GE preenche
+sfx33 q 1650 key-press.mp3        inicio -16 dB da voz (ganho -1.7) mo07: VEM PRA MAIOR,
+sfx34 q 1668 key-press.mp3        inicio -16 dB da voz (ganho -2.1) mo07: VEM PRA MELHOR,
+sfx35 q 1686 click.mp3            inicio -16 dB da voz (ganho -12.6) mo07: VEM PRA GE!
+sfx36 q 1690 sparkle.mp3          inicio -13 dB da voz (ganho -25.4) mo07: GE! estala e a logo pulsa

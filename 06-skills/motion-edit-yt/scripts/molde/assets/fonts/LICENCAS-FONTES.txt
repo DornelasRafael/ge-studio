@@ -1,0 +1,27 @@
+Fontes incluídas (todas livres para distribuir, SIL Open Font License 1.1).
+Texto completo da licença: OFL-Inter.txt (Inter) e OFL-Allura.txt (Allura), nesta pasta.
+
+== Allura-Regular.ttf (Allura Regular)
+Copyright: Copyright 2010 The Allura Project Authors (https://github.com/googlefonts/allura)
+Licença: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL
+Texto da licença: https://scripts.sil.org/OFL
+
+== Inter-ExtraBold.ttf (Inter ExtraBold)
+Copyright: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Licença: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org
+Texto da licença: https://openfontlicense.org
+
+== Inter-Medium.ttf (Inter Medium)
+Copyright: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Licença: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org
+Texto da licença: https://openfontlicense.org
+
+== Inter-Regular.ttf (Inter Regular)
+Copyright: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Licença: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org
+Texto da licença: https://openfontlicense.org
+
+== Inter_18pt-Light.ttf (Inter 18pt Light)
+Copyright: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Licença: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org
+Texto da licença: https://openfontlicense.org

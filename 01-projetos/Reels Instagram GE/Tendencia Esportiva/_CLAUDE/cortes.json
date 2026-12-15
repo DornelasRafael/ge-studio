@@ -1,0 +1,79 @@
+{
+ "versao": "02",
+ "fps": 30,
+ "duracao": 52.93333333333333,
+ "segmentos": [
+  {
+   "id": 1,
+   "arquivo": "IMG_2387.MOV",
+   "inicio": 0.5,
+   "fim": 7.633333333333334,
+   "texto": "Você já repararam que não importa",
+   "na_sequencia": 0.0
+  },
+  {
+   "id": 2,
+   "arquivo": "IMG_2388.MOV",
+   "inicio": 0.9,
+   "fim": 4.733333333333333,
+   "texto": "E existe um motivo pra isso,",
+   "na_sequencia": 7.133333333333334
+  },
+  {
+   "id": 3,
+   "arquivo": "IMG_2389.MOV",
+   "inicio": 0.7666666666666667,
+   "fim": 5.866666666666666,
+   "texto": "O que antes era só para",
+   "na_sequencia": 10.966666666666667
+  },
+  {
+   "id": 4,
+   "arquivo": "IMG_2398.MOV",
+   "inicio": 0.8333333333333334,
+   "fim": 12.266666666666667,
+   "texto": "Ah, e não é só pela",
+   "na_sequencia": 16.066666666666666
+  },
+  {
+   "id": 5,
+   "arquivo": "IMG_2399.MOV",
+   "inicio": 0.3,
+   "fim": 4.4,
+   "texto": "Ou seja, você tem estilo e",
+   "na_sequencia": 27.5
+  },
+  {
+   "id": 6,
+   "arquivo": "IMG_2400.MOV",
+   "inicio": 0.43333333333333335,
+   "fim": 5.166666666666667,
+   "texto": "E hoje, você nem precisa estar",
+   "na_sequencia": 31.6
+  },
+  {
+   "id": 7,
+   "arquivo": "IMG_2402.MOV",
+   "inicio": 0.0,
+   "fim": 7.1,
+   "texto": "No final das contas as tendências",
+   "na_sequencia": 36.333333333333336
+  },
+  {
+   "id": 8,
+   "arquivo": "IMG_2404.MOV",
+   "inicio": 0.26666666666666666,
+   "fim": 4.666666666666667,
+   "texto": "E é por esse motivo que",
+   "na_sequencia": 43.43333333333333
+  },
+  {
+   "id": 9,
+   "arquivo": "IMG_2405.MOV",
+   "inicio": 0.36666666666666664,
+   "fim": 5.466666666666667,
+   "texto": "Gostou dessa curiosidade? Deixe aqui nos",
+   "na_sequencia": 47.833333333333336
+  }
+ ]
+}

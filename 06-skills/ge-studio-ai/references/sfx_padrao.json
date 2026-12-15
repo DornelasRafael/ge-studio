@@ -1,0 +1,14 @@
+{
+ "_sobre": "Modelo do <projeto>/hf/audio/sfx_fontes.json (mixar_audio.py da motion-edit-yt). Efeitos do media-use: Pixabay Content License (uso comercial sem atribuição; ver CREDITS.md). Medidos em 26/11/2026. Preencha a trilha com um arquivo licenciado ou registre a aprovação da ausência com {\"omitir\": true, \"motivo\": \"...\"}.",
+ "trilha": {"arquivo": null, "origem": null, "licenca": null},
+ "efeitos": {
+  "whoosh_curto": {"arquivo": "~/.claude/skills/media-use/audio/assets/sfx/whoosh-short.mp3", "trecho": "inteiro", "origem": "media-use (Pixabay)", "licenca": "Pixabay Content License"},
+  "whoosh_transicao": {"arquivo": "~/.claude/skills/media-use/audio/assets/sfx/whoosh-cinematic.mp3", "trecho": "ativo", "origem": "media-use (Pixabay)", "licenca": "Pixabay Content License"},
+  "swish": {"arquivo": "~/.claude/skills/media-use/audio/assets/sfx/whoosh.mp3", "trecho": "ativo", "origem": "media-use (Pixabay)", "licenca": "Pixabay Content License"},
+  "pop": {"arquivo": "~/.claude/skills/media-use/audio/assets/sfx/pop.mp3", "trecho": "inteiro", "origem": "media-use (Pixabay)", "licenca": "Pixabay Content License"},
+  "tique": {"arquivo": "~/.claude/skills/media-use/audio/assets/sfx/click-soft.mp3", "trecho": "inteiro", "origem": "media-use (Pixabay)", "licenca": "Pixabay Content License"},
+  "digitacao": {"arquivo": "~/.claude/skills/media-use/audio/assets/sfx/typing.mp3", "trecho": "ativo", "origem": "media-use (Pixabay)", "licenca": "Pixabay Content License"},
+  "brilho": {"arquivo": "~/.claude/skills/media-use/audio/assets/sfx/sparkle.mp3", "trecho": "ativo", "origem": "media-use (Pixabay)", "licenca": "Pixabay Content License"},
+  "caneta": {"omitir": true, "motivo": "sem equivalente na biblioteca (lápis no papel); ponha um arquivo licenciado em 02-biblioteca/efeitos e troque aqui"}
+ }
+}

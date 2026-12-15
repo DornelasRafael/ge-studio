@@ -1,0 +1,31 @@
+# Fala no tempo da sequência (cortes v02, 30 qps, total 00:52.28 = 52.933 s)
+# tempo mm:ss.qq | segmento | frase   ;  [CORTE] = tempo exato do fim do segmento
+== s01 IMG_2387.MOV  começa 00:00.00 (0.000 s)
+00:00.00-00:03.29  s01  (0.00-3.97)  Você já repararam que não importa o ano e nem a tendência do momento,
+00:04.13-00:06.29  s01  (4.43-6.97)  as peças esportivas nunca saem de moda.
+   [CORTE] 00:07.04 = 7.133 s
+== s02 IMG_2388.MOV  começa 00:07.04 (7.133 s)
+00:07.15-00:10.23  s02  (7.50-10.77)  E existe um motivo pra isso, vem cá que eu vou te contar.
+   [CORTE] 00:10.29 = 10.967 s
+== s03 IMG_2389.MOV  começa 00:10.29 (10.967 s)
+00:10.29-00:15.29  s03  (10.97-15.97)  O que antes era só para o esporte, saiu das quadras, foi para a rua e agora virou moda.
+   [CORTE] 00:16.02 = 16.067 s
+== s04 IMG_2398.MOV  começa 00:16.02 (16.067 s)
+00:16.02-00:27.05  s04  (16.07-27.17)  Ah, e não é só pela estética viu gente, tecidos como dry fit foram criados justamente para ajudar na absorção de suor, dando mais levesa, conforto e ajudando na liberdade dos movimentos.
+   [CORTE] 00:27.15 = 27.500 s
+== s05 IMG_2399.MOV  começa 00:27.15 (27.500 s)
+00:27.15-00:31.13  s05  (27.50-31.43)  Ou seja, você tem estilo e liberdade tudo na mesma peça.
+   [CORTE] 00:31.18 = 31.600 s
+== s06 IMG_2400.MOV  começa 00:31.18 (31.600 s)
+00:31.18-00:36.04  s06  (31.60-36.13)  E hoje, você nem precisa estar praticando um esporte pra usar uma peça esportiva como essa.
+   [CORTE] 00:36.10 = 36.333 s
+== s07 IMG_2402.MOV  começa 00:36.10 (36.333 s)
+00:36.10-00:43.09  s07  (36.33-43.30)  No final das contas as tendências podem mudar, mas o estilo, conforto e personalidade estão sempre na moda.
+   [CORTE] 00:43.13 = 43.433 s
+== s08 IMG_2404.MOV  começa 00:43.13 (43.433 s)
+00:43.13-00:47.17  s08  (43.43-47.57)  E é por esse motivo que as peças esportivas estão cada vez mais no nosso dia a dia.
+   [CORTE] 00:47.25 = 47.833 s
+== s09 IMG_2405.MOV  começa 00:47.25 (47.833 s)
+00:47.25-00:49.01  s09  (47.83-49.03)  Gostou dessa curiosidade?
+00:49.12-00:52.17  s09  (49.40-52.57)  Deixe aqui nos comentários quais outros temas a gente pode trazer.
+   [CORTE] 00:52.28 = 52.933 s

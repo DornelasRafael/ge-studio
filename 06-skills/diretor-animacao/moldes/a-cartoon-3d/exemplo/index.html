@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <!-- GSAP: o HyperFrames serve esta URL exata do pacote dele (sem rede no render) -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Montserrat Studio"; src: url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-display: block; }
+      @font-face { font-family: "Montserrat Studio"; src: url("assets/fonts/montserrat-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #231314; }
+      #motor { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; z-index: 0; }
+      #legenda { z-index: 2; }
+      /* pré-carrega a fonte local (o motor também escreve em canvas com ela) */
+      #fonte-pre { position: absolute; left: -9999px; top: 0; font-family: "Montserrat Studio"; font-weight: 900; }
+    </style>
+  </head>
+  <body>
+    <!-- Estilo A (cartoon 3D com nanquim): canvas do motor (assets/motor.js, gerado pelo build.mjs do molde),
+         camada de legenda (compositions/legenda.html, gerada de palavras.json) e a mixagem (assets/mix.wav, do SOM).
+         Os data-duration abaixo são reescritos a cada build a partir de video/historia.ts. -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="3" data-fps="30" data-width="1080" data-height="1920">
+      <canvas id="motor" width="1080" height="1920" data-layout-ignore></canvas>
+      <span id="fonte-pre" data-layout-ignore>Ãç</span>
+      <div id="legenda" data-composition-id="legenda" data-composition-src="compositions/legenda.html"
+        data-start="0" data-duration="3" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="3" data-track-index="10" data-volume="1"></audio>
+    </div>
+    <script src="assets/motor.js"></script>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

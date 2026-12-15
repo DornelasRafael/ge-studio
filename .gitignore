@@ -1,0 +1,100 @@
+# ===== Nunca sobe para o Git =====
+# Ambientes e dependências: recriados por 05-ferramentas/maquina/preparar-maquina.ps1
+venv/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Segredos (por garantia)
+.env
+.env.*
+*.key
+*.pem
+client_secret*.json
+token*.json
+credentials*.json
+
+# Ferramentas pesadas e modelos de IA (recriados/baixados das fontes oficiais pelo preparar-maquina.ps1)
+05-ferramentas/voicestudio/runtime/
+05-ferramentas/voicestudio/modelos-hf/
+05-ferramentas/voicestudio/repo/
+05-ferramentas/voicestudio/instalador/*.exe
+05-ferramentas/voicestudio/logs/
+05-ferramentas/voicestudio/testes-2026-12-01/audios/
+# edge-tts e Kokoro: aposentados em 01/12/2026 (narração só com VoxCPM2); ficam fora do repositório
+05-ferramentas/edge-tts/
+05-ferramentas/kokoro/
+
+# Gravações brutas que chegam (ficam só na máquina)
+00-entrada/*
+!00-entrada/.gitkeep
+
+# Projetos: sobem as fontes da edição; vídeos renderizados e pastas de trabalho não
+01-projetos/*/out/
+01-projetos/*/work/
+01-projetos/**/*.mp4
+01-projetos/**/*.mov
+01-projetos/**/*.zip
+
+# Arquivo: só as anotações
+04-arquivo/**/*.mp4
+04-arquivo/**/*.mov
+04-arquivo/**/*.zip
+
+# Pacotes de migração antigos
+03-pesquisa/**/*.zip
+
+# Lixo do sistema
+Thumbs.db
+desktop.ini
+.tmp-*
+
+# Áudios de teste do Kokoro (aposentado) dentro dos projetos
+01-projetos/**/*kokoro*
+
+# Molde A e projetos HyperFrames: render e cache locais
+.hyperframes/
+renders/
+06-skills/diretor-animacao/moldes/*/exemplo/stills/
+01-projetos/*/assets/motor.js
+01-projetos/*/audio/*.wav
+01-projetos/*/audio/teste/
+01-projetos/*/assets/mix.wav
+01-projetos/*/out/*.png
+01-projetos/*/out/stills-*/
+
+# Edição de gravações: áudios e intermediários gerados de novo pelos scripts (projetos em qualquer nível)
+01-projetos/**/_CLAUDE/**/*.wav
+01-projetos/**/_CLAUDE/**/*.mkv
+01-projetos/**/pecas/sfx_v*/
+01-projetos/**/audio/stems/
+01-projetos/**/pecas/mix.wav
+01-projetos/**/pecas/mix_v*.wav
+01-projetos/**/audio/**/*.wav
+01-projetos/**/audio/**/stems*/
+01-projetos/**/out/**/*.wav
+01-projetos/**/out/**/*.png
+*.blend1
+
+# Personagens 3D: intermediários do Meshy (pesados, refazíveis)
+02-biblioteca/personagens/**/*_sem_rig.glb
+02-biblioteca/personagens/**/*_remesh.glb
+02-biblioteca/movimentos/clips/**/gestos_lote*.glb
+
+# Personagens modulares: sobe só a versão ATUAL (rig + GLB de narração) e as fontes do Meshy; as iterações ficam na máquina
+02-biblioteca/personagens/*/modular_v*/*.blend
+02-biblioteca/personagens/*/modular_v*/*.glb
+02-biblioteca/personagens/*/modular_v*/refs/*.mp4
+02-biblioteca/personagens/*/modular_v*/dedos/
+02-biblioteca/personagens/*/modular_v*/pintura/**
+!02-biblioteca/personagens/*/modular_v*/pintura/**/
+!02-biblioteca/personagens/*/modular_v*/pintura/casca_unica/relatorio.md
+!02-biblioteca/personagens/*/modular_v*/pintura/casca_unica/grade_8vistas.png
+!02-biblioteca/personagens/*/modular_v*/pintura/casca_unica/troca_*.mp4
+!02-biblioteca/personagens/*/modular_v*/pintura/comparacao/A_B_C_*.png
+02-biblioteca/personagens/*/*.fbx
+
+# Bibliotecas Python do Blender (xatlas, pymeshlab): recriadas pelo preparar-maquina.ps1
+05-ferramentas/blender-pylibs/
+

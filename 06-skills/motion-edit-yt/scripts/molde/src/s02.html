@@ -1,0 +1,49 @@
+META s02 2.7243 2.6066 6
+===CSS===
+#s02-w{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 960px}
+#s02-circ{position:absolute;left:-289.95px;top:1216.50px;width:1121.4px;height:1121.4px;border-radius:50%;background:#009a94}
+#s02-foto{position:absolute;left:-34.6px;top:703.5px;width:912.28px;height:1484.74px}
+#s02-faixa{position:absolute;left:232.88px;top:866.60px;width:276.75px;height:48px;background:rgba(0,154,148,0.35);
+  transform:rotate(9.4deg);filter:blur(0.8px)}
+#s02-aneis{position:absolute;left:-10.2px;top:170.85px;width:0;height:0;filter:blur(2.5px)}
+#s02-theyre{font-family:'NHL';font-size:142.50px;left:529.69px;top:377.39px;color:#070707}
+#s02-with{font-family:'NHL';font-size:150.00px;left:535.88px;top:637.80px;color:#070707}
+#s02-born{position:absolute;left:741.90px;top:596.40px;width:0;height:0;transform:rotate(-5.57deg)}
+#s02-bornc{position:absolute;left:-271.88px;top:-66.75px;width:543.75px;height:133.50px;border:3.4px solid #080808;background:transparent}
+#s02-bornt{font-family:'NHM';font-size:134.50px;left:-226.12px;top:-70.28px;color:#070707}
+#s02-pot{position:absolute;left:759.90px;top:836.55px;width:0;height:0;transform:rotate(2.74deg)}
+#s02-potc{position:absolute;left:-143.38px;top:-62.15px;width:286.75px;height:124.30px;background:#089c96;border:2.5px solid #073431}
+#s02-pott{font-family:'NHM';font-size:120.00px;left:-96.38px;top:-65.16px;color:#070d0c}
+===HTML===
+<div id="s02-w">
+  <div id="s02-aneis"><svg width="1" height="1" style="left:0;top:0"><g fill="none" stroke="#efefef" stroke-width="63">
+    <circle cx="0" cy="0" r="132"/><circle cx="0" cy="0" r="274.5"/><circle cx="0" cy="0" r="420"/></g></svg></div>
+  <div id="s02-circ"></div>
+  <img id="s02-foto" src="assets/img/terno_ext.png">
+  <div id="s02-faixa"></div>
+  <div id="s02-theyre" class="t">{{ch:foi a que}}</div>
+  <div id="s02-born"><div id="s02-bornc"></div><div id="s02-bornt" class="t">{{ch:Alguém}}</div></div>
+  <div id="s02-with" class="t">precisa</div>
+  <div id="s02-pot"><div id="s02-potc"></div><div id="s02-pott" class="t">ver.</div></div>
+</div>
+===JS===
+const WQ=Q([[-14.001,-14],[0.000,0],[14.001,14],[71.730,44],[90.729,63],[155.928,92],[163.929,100],[200.028,117],[208.029,125],[223.029,140],[247.032,155],[260.031,168],[309.129,186],[315.630,192.5],[379.560,229],[396.561,246],[439.710,269],[482.859,292]]); const TR=t=>WQ(t)/30;   // cúbica monotônica: sem tranco de velocidade nas emendas
+const TWq=L([[0.000,0.000],[8.400,8.400],[31.830,30.600],[42.030,43.200],[52.830,55.200],[72.630,71.400],[86.430,85.200],[97.830,95.700],[110.430,109.500],[125.430,122.100],[133.830,126.900],[163.230,156.300],[170.430,162.900],[174.030,166.500],[186.030,175.500],[207.030,196.500],[243.030,226.500],[259.830,243.300],[284.430,269.700],[296.430,279.300],[318.030,300.900],[357.030,337.200],[372.060,350.400],[392.460,370.800],[412.860,394.200],[424.110,402.000],[439.710,417.600]]); const TW=t=>TWq(t)/30;
+const WX=Q([[54,-546.7],[55,-481.5],[56,-423.7],[57,-373.9],[58,-331.2],[59,-294.6],[60,-263.2],[61,-236.2],[62,-212.4],[63,-191.2],[64,-172.2],[65,-155],[66,-139.4],[67,-125.1],[68,-111.8],[69,-99.4],[70,-88],[71,-77.4],[72,-67.6],[73,-58.6],[74,-50.4],[75,-42.9],[76,-36],[77,-29.8],[78,-24.2],[79,-19.1],[80,-14.5],[81,-10.4],[82,-6.7],[83,-3.5],[84,-0.5],[85,2.1],[86,4.5],[87,6.6],[88,8.5],[89,10.3],[90,12]]), WS=Q([[90,1],[91,0.986],[92,0.971],[93,0.94],[94,0.894],[95,0.836]]);
+const WB=Q([[91,0],[92,0.8],[93,2],[94,5],[95,8]]);
+const wiO=Q([[103,0],[105,0.3],[107,0.7],[110,1]]), wiB=Q([[103,6],[106,3.5],[110,0]]);
+const poO=Q([[113,0],[114,0.3],[116,0.55],[118,0.8],[120,0.95],[123,1]]), poB=Q([[113,40],[114,37],[116,27],[118,15],[120,6],[123,0]]);
+const bcL=Q([[89.5,100],[90.5,86],[91.5,52],[92.5,18],[93.5,0]]);
+const ALG={0: [[90, 91, 0.3], [92, 93, 1], [94, 95, 1], [95, 96, 0.5], [96, 999, 1]], 1: [[91, 92, 1], [93, 999, 1]], 2: [[92, 94, 1], [95, 999, 1]], 3: [[93, 999, 1]], 4: [[90.5, 91.5, 1], [94, 999, 1]], 5: [[91.5, 92.5, 0.6], [95.5, 999, 1]]};
+const W=$('#s02-w'), TY=$$('#s02-theyre .ch'), BN=$$('#s02-bornt .ch');
+dirigir('s02',2.7243,2.6066,t=>{
+  const tw=TW(t), q=tw*30, tr=TR(t), s=WS(tr);
+  P(W,{x:WX(tr)*1.5,s:s,o:1-rampa(tr*30,93.6,95.6)}); mblur(W,0.32*Math.abs(vel(x=>WX(TR(x)),t))*1.5/s,0,WB(tr)/s);
+  TY.forEach((c,i)=>{const u=rampa(q,81+i*1.2,81+i*1.2+3); c.style.opacity=u.toFixed(3); c.style.filter=u<0.98?`blur(${(3*(1-u)).toFixed(2)}px)`:'none';});
+  BN.forEach((c,i)=>{const o=suave(ALG[i],q,2.5); c.style.opacity=o.toFixed(3); c.style.filter=o<0.98?`blur(${(2.5*(1-o)).toFixed(2)}px)`:'none';});
+  $('#s02-bornc').style.clipPath=`inset(-6px -6px -6px ${bcL(tw).toFixed(1)}%)`;
+  $('#s02-bornc').style.opacity=rampa(q,89.5,90.5).toFixed(3);
+  P($('#s02-with'),{o:wiO(tw),b:wiB(tw)});
+  P($('#s02-pot'),{o:poO(tw),b:poB(tw)});
+  $('#s02-pot').style.transform='rotate(2.74deg)';
+});

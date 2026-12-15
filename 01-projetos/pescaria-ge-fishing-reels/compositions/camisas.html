@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #cm-cena, #cm-tudo { position: absolute; inset: 0; }
+    #cm-fundo { position: absolute; inset: -200px;
+      background: radial-gradient(70% 45% at 50% 58%, #15528a 0%, #0a2647 48%, #04101f 100%); }
+    #cm-halo { position: absolute; left: 90px; top: 760px; width: 900px; height: 900px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(133,193,7,0.22) 0%, rgba(133,193,7,0) 65%); }
+    #cm-palco { position: absolute; inset: 0; transform-origin: 540px 1200px; }
+    .cm-camisa { position: absolute; width: 740px; height: 676px; }
+    #cm-a { left: -10px; top: 610px; }
+    #cm-b { left: 330px; top: 1170px; }
+    #cm-a img, #cm-b img { width: 100%; height: 100%; display: block; }
+    #cm-sombra-a, #cm-sombra-b { position: absolute; width: 560px; height: 70px; border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(0,0,0,0.45), rgba(0,0,0,0)); }
+    #cm-sombra-a { left: 80px; top: 1280px; }
+    #cm-sombra-b { left: 420px; top: 1820px; }
+    #cm-logo { position: absolute; left: 480px; top: 288px; width: 120px; height: 160px; }
+    #cm-anel { position: absolute; left: 450px; top: 278px; width: 180px; height: 180px; border-radius: 50%;
+      border: 5px solid #85C107; opacity: 0; }
+    #cm-titulo { position: absolute; left: 0; top: 470px; width: 1080px; text-align: center; font-family: 'League Gothic', sans-serif;
+      font-size: 124px; line-height: 1; letter-spacing: 2px; text-transform: uppercase; color: #fff; text-shadow: 0 8px 26px rgba(0,0,0,0.5); }
+    #cm-titulo span { display: inline-block; margin: 0 10px; }
+    #cm-titulo .verde { color: #85C107; }
+    #cm-selo { position: absolute; left: 90px; top: 1210px; width: 220px; height: 220px; }
+    #cm-selo svg { position: absolute; inset: 0; }
+    #cm-selo div { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center;
+      font-family: 'League Gothic', sans-serif; font-size: 40px; line-height: 0.95; color: #0a2647; text-transform: uppercase; }
+  </style>
+  <div id="root" data-composition-id="camisas" data-width="1080" data-height="1920">
+    <div id="cm-cena" class="clip" data-start="0" data-duration="2.7" data-track-index="0" data-layout-allow-overflow data-layout-allow-overlap>
+     <div id="cm-tudo">
+      <div id="cm-fundo"></div>
+      <div id="cm-halo"></div>
+      <div id="cm-palco">
+        <div id="cm-sombra-a"></div><div id="cm-sombra-b"></div>
+        <div id="cm-a" class="cm-camisa"><img src="assets/img/camisa-a.png" alt="" /></div>
+        <div id="cm-b" class="cm-camisa"><img src="assets/img/camisa-b.png" alt="" /></div>
+      </div>
+      <div id="cm-selo">
+        <svg viewBox="0 0 220 220"><polygon id="cm-selo-p" fill="#85C107" points="" /></svg>
+        <div>Persona-<br />lizada</div>
+      </div>
+      <div id="cm-anel"></div>
+      <img id="cm-logo" src="assets/img/logo-ge.svg" alt="GE Fishing" />
+      <div id="cm-titulo"><span>A</span><span>camisa</span><span class="verde">certa.</span></div>
+     </div>
+    </div>
+  </div>
+  <script>
+    // Cena 2 (2,45–5,15 s no vídeo): as duas camisas entram flutuando no azul-marinho; logo GE no "GE Fishing",
+    // "A CAMISA CERTA." na fala, selo serrilhado verde-limão. Tempos locais: GE Fishing 0,19 · camisa 1,50 · certa 2,0.
+    const DUR = 2.7;
+    const pts = []; for (let i = 0; i < 40; i++) { const r = i % 2 ? 96 : 108, a = (i / 40) * Math.PI * 2;
+      pts.push((110 + r * Math.cos(a)).toFixed(1) + ',' + (110 + r * Math.sin(a)).toFixed(1)); }
+    document.getElementById('cm-selo-p').setAttribute('points', pts.join(' '));
+
+    const tl = gsap.timeline({ paused: true });
+    // entrada: vem de baixo (continua o chicote da cena 1)
+    tl.from('#cm-tudo', { y: 1300, duration: 0.32, ease: 'expo.out' }, 0);
+    // camisas: A pela esquerda, B pela direita, girando; depois flutuam (balanço lento)
+    tl.from('#cm-a', { x: -900, rotation: -14, duration: 0.6, ease: 'expo.out' }, 0.04);
+    tl.from('#cm-b', { x: 900, rotation: 12, duration: 0.6, ease: 'expo.out' }, 0.14);
+    tl.to('#cm-a', { y: -16, rotation: -1.6, duration: 1.3, ease: 'sine.inOut', yoyo: true, repeat: 1 }, 0.66);
+    tl.to('#cm-b', { y: 14, rotation: 1.4, duration: 1.2, ease: 'sine.inOut', yoyo: true, repeat: 1 }, 0.74);
+    tl.fromTo('#cm-palco', { scale: 1 }, { scale: 1.05, duration: DUR, ease: 'none' }, 0);
+    // logo GE no "GE Fishing", com um anel verde
+    tl.from('#cm-logo', { scale: 0.4, opacity: 0, duration: 0.34, ease: 'back.out(2.4)' }, 0.18);
+    tl.fromTo('#cm-anel', { scale: 0.6, opacity: 0.9 }, { scale: 1.5, opacity: 0, duration: 0.6, ease: 'power2.out' }, 0.22);
+    // título palavra a palavra; "CERTA." bate na fala
+    tl.from('#cm-titulo span:nth-child(1), #cm-titulo span:nth-child(2)', { y: 60, opacity: 0, duration: 0.28, ease: 'power3.out', stagger: 0.08 }, 1.42);
+    tl.fromTo('#cm-titulo .verde', { scale: 1.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.24, ease: 'back.out(2.2)' }, 1.98);
+    // selo serrilhado
+    tl.from('#cm-selo', { scale: 0, rotation: -120, duration: 0.42, ease: 'back.out(1.8)' }, 0.98);
+    tl.to('#cm-selo', { rotation: 10, duration: 1.2, ease: 'none' }, 1.4);
+    // saída: chicote para a esquerda
+    tl.to('#cm-tudo', { x: -1300, duration: 0.2, ease: 'power3.in' }, DUR - 0.2);
+    window.__timelines['camisas'] = tl;
+  </script>
+</template>

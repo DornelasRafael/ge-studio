@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0a2647; }
+    #go-cena, #go-tudo { position: absolute; inset: 0; }
+    #go-fundo { position: absolute; inset: 0; background: radial-gradient(80% 50% at 50% 30%, #15528a 0%, #0a2647 55%, #04101f 100%); }
+    #go-cam { position: absolute; left: 0; top: -120px; width: 1080px; height: 1920px; transform-origin: 540px 640px; }
+    #go-img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #go-ziper { position: absolute; left: 534px; top: 520px; width: 12px; height: 470px; border-radius: 6px; background: #85C107;
+      box-shadow: 0 0 18px 6px rgba(133,193,7,0.75); transform-origin: 50% 0%; opacity: 0; }
+    #go-sombra { position: absolute; left: 0; right: 0; top: 900px; bottom: 0;
+      background: linear-gradient(to bottom, rgba(4,16,31,0) 0%, rgba(4,16,31,0.55) 40%, rgba(4,16,31,0.8) 100%); }
+    .go-rotulo { position: absolute; left: 128px; padding: 6px 26px 2px; font-family: 'League Gothic', sans-serif; font-size: 118px;
+      line-height: 1; letter-spacing: 2px; text-transform: uppercase; }
+    .go-rotulo span { display: inline-block; }
+    #go-r1 { top: 1000px; background: #0a2647; color: #fff; }
+    #go-r2 { top: 1134px; background: #85C107; color: #0a2647; }
+  </style>
+  <div id="root" data-composition-id="gola" data-width="1080" data-height="1920">
+    <div id="go-cena" class="clip" data-start="0" data-duration="1.6" data-track-index="0" data-layout-allow-overflow data-layout-allow-overlap>
+     <div id="go-tudo">
+      <div id="go-fundo"></div>
+      <div id="go-cam">
+        <img id="go-img" src="assets/img/close-gola.png" alt="" />
+        <div id="go-ziper"></div>
+      </div>
+      <div id="go-sombra"></div>
+      <div id="go-r1" class="go-rotulo"><span>Gola</span> <span>alta</span></div>
+      <div id="go-r2" class="go-rotulo"><span>com zíper</span></div>
+     </div>
+    </div>
+  </div>
+  <script>
+    // Cena 4 (6,20–7,80 s): close da gola alta com zíper (camisa amarela). O zíper acende em verde-limão no "zíper".
+    // Tempos locais: "gola" 0,12 · "alta" 0,52 · "com" 0,82 · "zíper" 1,14.
+    const DUR = 1.6;
+    const tl = gsap.timeline({ paused: true });
+    tl.from('#go-tudo', { x: 1250, duration: 0.24, ease: 'expo.out' }, 0);
+    tl.fromTo('#go-cam', { scale: 1.0 }, { scale: 1.1, duration: DUR, ease: 'power1.inOut' }, 0);
+    tl.from('#go-r1', { clipPath: 'inset(0% 100% 0% 0%)', duration: 0.26, ease: 'power3.out' }, 0.1);
+    tl.from('#go-r1 span:nth-child(2)', { y: 40, opacity: 0, duration: 0.2, ease: 'power3.out' }, 0.5);
+    tl.from('#go-r2', { clipPath: 'inset(0% 100% 0% 0%)', duration: 0.26, ease: 'power3.out' }, 0.8);
+    tl.fromTo('#go-ziper', { scaleY: 0, opacity: 1 }, { scaleY: 1, opacity: 1, duration: 0.24, ease: 'power2.out' }, 1.1);
+    tl.to('#go-ziper', { opacity: 0, duration: 0.2, ease: 'power1.in' }, 1.38);
+    tl.to('#go-tudo', { x: -1300, duration: 0.17, ease: 'power3.in' }, DUR - 0.17);
+    window.__timelines['gola'] = tl;
+  </script>
+</template>

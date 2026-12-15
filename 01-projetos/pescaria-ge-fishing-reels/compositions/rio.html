@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #04101f; }
+    #ri-cena, #ri-tudo { position: absolute; inset: 0; }
+    #ri-fundo { position: absolute; inset: 0; transform-origin: 900px 800px; }
+    #ri-foto { position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #ri-sol { position: absolute; left: 640px; top: 330px; width: 900px; height: 900px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,200,120,0.75) 0%, rgba(255,160,70,0.25) 35%, rgba(255,160,70,0) 68%);
+      mix-blend-mode: screen; opacity: 0.35; }
+    #ri-topo { position: absolute; left: 0; right: 0; top: 0; height: 760px;
+      background: linear-gradient(to bottom, rgba(4,16,31,0.6) 0%, rgba(4,16,31,0.25) 55%, rgba(4,16,31,0) 100%); }
+    #ri-pescador { position: absolute; left: -30px; top: 540px; width: 1024px; height: 1536px; transform-origin: 500px 1536px; }
+    #ri-pescador img { width: 100%; height: 100%; display: block; }
+    .ri-linha { position: absolute; left: 128px; font-family: 'League Gothic', sans-serif; font-size: 104px; line-height: 1;
+      letter-spacing: 2px; text-transform: uppercase; color: #fff; text-shadow: 0 8px 26px rgba(0,0,0,0.55); }
+    .ri-linha span { display: inline-block; margin-right: 18px; }
+    #ri-t1 { top: 300px; }
+    #ri-t2 { top: 404px; color: #85C107; }
+    #ri-flash { position: absolute; inset: 0; background: radial-gradient(90% 60% at 80% 40%, #fff6e0 0%, #ffd9a0 60%, #ffb870 100%); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="rio" data-width="1080" data-height="1920">
+    <div id="ri-cena" class="clip" data-start="0" data-duration="3.4" data-track-index="0" data-layout-allow-overflow data-layout-allow-overlap>
+     <div id="ri-tudo">
+      <div id="ri-fundo"><img id="ri-foto" src="assets/img/rio.jpg" alt="" /><div id="ri-sol"></div></div>
+      <div id="ri-topo"></div>
+      <div id="ri-pescador"><img src="assets/img/pescador.png" alt="" /></div>
+      <div id="ri-t1" class="ri-linha"><span>Do</span><span>amanhecer</span></div>
+      <div id="ri-t2" class="ri-linha"><span>ao</span><span>último</span><span>lance</span></div>
+     </div>
+      <div id="ri-flash"></div>
+    </div>
+  </div>
+  <script>
+    // Cena 5 (7,80–11,20 s): rio ao amanhecer + pescador recortado em camadas (parallax); o sol abre no "amanhecer";
+    // sai num clarão de sol para a cena do grupo. Tempos locais: "feita" 0,22 · "amanhecer" ~1,6 · "último lance" ~2,35.
+    const DUR = 3.4;
+    const tl = gsap.timeline({ paused: true });
+    tl.from('#ri-tudo', { x: 1250, duration: 0.26, ease: 'expo.out' }, 0);
+    // camadas: o fundo chega devagar e anda para a direita; o pescador anda menos e cresce um pouco (parallax)
+    tl.fromTo('#ri-fundo', { scale: 1.05, x: 0 }, { scale: 1.13, x: -40, duration: DUR, ease: 'none' }, 0);
+    tl.fromTo('#ri-pescador', { scale: 1.0, x: 30 }, { scale: 1.05, x: -10, duration: DUR, ease: 'power1.out' }, 0);
+    tl.to('#ri-sol', { opacity: 0.95, scale: 1.25, duration: 1.0, ease: 'power2.out' }, 1.5);
+    tl.from('#ri-t1 span', { y: 50, opacity: 0, duration: 0.3, ease: 'power3.out', stagger: 0.09 }, 1.5);
+    tl.from('#ri-t2 span', { y: 50, opacity: 0, duration: 0.3, ease: 'power3.out', stagger: 0.09 }, 2.25);
+    // clarão de sol (a próxima cena começa clara e abre)
+    tl.to('#ri-flash', { opacity: 0.92, duration: 0.2, ease: 'power2.in' }, DUR - 0.2);
+    window.__timelines['rio'] = tl;
+  </script>
+</template>

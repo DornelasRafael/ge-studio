@@ -1,0 +1,328 @@
+{
+ "versao": "v02",
+ "total_quadros": 1738,
+ "obs": "quadros na sequência (30 qps). abaixo = dB abaixo do RMS da voz. Efeitos: media-use (Pixabay, uso comercial sem crédito). filtro asetrate = variação de altura (não é outro arquivo). Faltam na biblioteca: plaquinhas de placar virando, carimbo, máquina de costura, passos, vapor, zumbido de neon.",
+ "trilha": {
+  "arquivo": "free-uplifting-music-seth-makes-sounds-ed5e37e7.mp3",
+  "desde_s": 0,
+  "abaixo_na_fala": 20,
+  "abaixo_na_cauda": 6,
+  "cauda_q": 1588,
+  "fade_in_s": 0.5,
+  "fade_out_s": 1.5,
+  "licenca": "CC0 1.0 (sem crédito)"
+ },
+ "sfx": [
+  {
+   "id": "sfx01",
+   "q": 0,
+   "arquivo": "pop.mp3",
+   "alinhar": "inicio",
+   "abaixo": 13,
+   "desc": "mo01: camisa bate e assenta (pop mais grave)",
+   "filtro": "asetrate=40800,aresample=48000"
+  },
+  {
+   "id": "sfx02",
+   "q": 168,
+   "arquivo": "click.mp3",
+   "alinhar": "inicio",
+   "abaixo": 14,
+   "desc": "mo01: placar trava em 2026"
+  },
+  {
+   "id": "sfx03",
+   "q": 202,
+   "arquivo": "impact-bass-1.mp3",
+   "alinhar": "inicio",
+   "abaixo": 10,
+   "desc": "mo01: carimbo NUNCA SAI DE MODA (maior impacto: ápice do gancho)",
+   "max_s": 0.7
+  },
+  {
+   "id": "sfx04",
+   "q": 214,
+   "arquivo": "whoosh-short.mp3",
+   "alinhar": "pico",
+   "abaixo": 18,
+   "desc": "mo01 sai para cima + cam02 chega de baixo"
+  },
+  {
+   "id": "sfx05",
+   "q": 287,
+   "arquivo": "impact-bass-2.mp3",
+   "alinhar": "pico",
+   "abaixo": 15,
+   "desc": "cam03: punch em \"vem cá\" (só a batida, sem o crescendo)",
+   "filtro": "atrim=start=1.9,asetpts=PTS-STARTPTS"
+  },
+  {
+   "id": "sfx06",
+   "q": 329,
+   "arquivo": "whoosh-cinematic.mp3",
+   "alinhar": "pico",
+   "abaixo": 13,
+   "desc": "cam05 acelera para o rosto e o mo02 chega em movimento",
+   "max_s": 1.6
+  },
+  {
+   "id": "sfx07",
+   "q": 402,
+   "arquivo": "key-press.mp3",
+   "alinhar": "inicio",
+   "abaixo": 18,
+   "desc": "mo02: QUADRA acende"
+  },
+  {
+   "id": "sfx08",
+   "q": 432,
+   "arquivo": "ping.mp3",
+   "alinhar": "inicio",
+   "abaixo": 17,
+   "desc": "mo02: placa RUA balança"
+  },
+  {
+   "id": "sfx09",
+   "q": 465,
+   "arquivo": "sparkle.mp3",
+   "alinhar": "inicio",
+   "abaixo": 16,
+   "desc": "mo02: neon MODA acende"
+  },
+  {
+   "id": "sfx10",
+   "q": 481,
+   "arquivo": "whoosh-short.mp3",
+   "alinhar": "pico",
+   "abaixo": 13,
+   "desc": "mo02 speed ramp para a esquerda + cam06 chega da direita (mais grave)",
+   "filtro": "asetrate=40800,aresample=48000"
+  },
+  {
+   "id": "sfx11",
+   "q": 593,
+   "arquivo": "riser.mp3",
+   "alinhar": "pico",
+   "abaixo": 15,
+   "desc": "mo03: mergulho na malha (riser corta no pico)",
+   "max_s": 1.54
+  },
+  {
+   "id": "sfx12",
+   "q": 602,
+   "arquivo": "pop.mp3",
+   "alinhar": "inicio",
+   "abaixo": 15,
+   "desc": "mo03: etiqueta DRY FIT"
+  },
+  {
+   "id": "sfx13",
+   "q": 682,
+   "arquivo": "pop.mp3",
+   "alinhar": "inicio",
+   "abaixo": 20,
+   "desc": "mo03: gota 1 (pop agudo)",
+   "filtro": "asetrate=72000,aresample=48000"
+  },
+  {
+   "id": "sfx14",
+   "q": 688,
+   "arquivo": "pop.mp3",
+   "alinhar": "inicio",
+   "abaixo": 20,
+   "desc": "mo03: gota 2 (pop agudo)",
+   "filtro": "asetrate=81600,aresample=48000"
+  },
+  {
+   "id": "sfx15",
+   "q": 694,
+   "arquivo": "pop.mp3",
+   "alinhar": "inicio",
+   "abaixo": 20,
+   "desc": "mo03: gota 3 (pop agudo)",
+   "filtro": "asetrate=67200,aresample=48000"
+  },
+  {
+   "id": "sfx16",
+   "q": 719,
+   "arquivo": "whoosh-short.mp3",
+   "alinhar": "pico",
+   "abaixo": 16,
+   "desc": "mo03 sai abrindo para o rosto (whoosh invertido)",
+   "filtro": "areverse"
+  },
+  {
+   "id": "sfx17",
+   "q": 726,
+   "arquivo": "click.mp3",
+   "alinhar": "inicio",
+   "abaixo": 17,
+   "desc": "mo04: LEVEZA"
+  },
+  {
+   "id": "sfx18",
+   "q": 741,
+   "arquivo": "key-press.mp3",
+   "alinhar": "inicio",
+   "abaixo": 17,
+   "desc": "mo04: CONFORTO",
+   "filtro": "asetrate=43200,aresample=48000"
+  },
+  {
+   "id": "sfx19",
+   "q": 777,
+   "arquivo": "click.mp3",
+   "alinhar": "inicio",
+   "abaixo": 17,
+   "desc": "mo04: LIBERDADE",
+   "filtro": "asetrate=53760,aresample=48000"
+  },
+  {
+   "id": "sfx20",
+   "q": 825,
+   "arquivo": "whoosh-short.mp3",
+   "alinhar": "pico",
+   "abaixo": 14,
+   "desc": "mo04 sai para cima + cam10 chega de baixo",
+   "filtro": "asetrate=52800,aresample=48000"
+  },
+  {
+   "id": "sfx21",
+   "q": 1041,
+   "arquivo": "impact-bass-1.mp3",
+   "alinhar": "inicio",
+   "abaixo": 15,
+   "desc": "mo05: camisa volta e bate (mais abafado)",
+   "filtro": "lowpass=f=1500",
+   "max_s": 0.8
+  },
+  {
+   "id": "sfx22",
+   "q": 1049,
+   "arquivo": "key-press.mp3",
+   "alinhar": "inicio",
+   "abaixo": 18,
+   "desc": "mo05: placar vira HOJE"
+  },
+  {
+   "id": "sfx23",
+   "q": 1196,
+   "arquivo": "click.mp3",
+   "alinhar": "inicio",
+   "abaixo": 17,
+   "desc": "mo05: trava ESTILO"
+  },
+  {
+   "id": "sfx24",
+   "q": 1215,
+   "arquivo": "click.mp3",
+   "alinhar": "inicio",
+   "abaixo": 17,
+   "desc": "mo05: trava CONFORTO",
+   "filtro": "asetrate=43200,aresample=48000"
+  },
+  {
+   "id": "sfx25",
+   "q": 1236,
+   "arquivo": "click.mp3",
+   "alinhar": "inicio",
+   "abaixo": 17,
+   "desc": "mo05: trava PERSONALIDADE",
+   "filtro": "asetrate=38400,aresample=48000"
+  },
+  {
+   "id": "sfx26",
+   "q": 1279,
+   "arquivo": "impact-bass-2.mp3",
+   "alinhar": "pico",
+   "abaixo": 12,
+   "desc": "mo05: carimbo SEMPRE NA MODA",
+   "filtro": "atrim=start=1.9,asetpts=PTS-STARTPTS"
+  },
+  {
+   "id": "sfx27",
+   "q": 1303,
+   "arquivo": "whoosh-short.mp3",
+   "alinhar": "pico",
+   "abaixo": 14,
+   "desc": "mo05 sai para cima + cam14 chega de baixo"
+  },
+  {
+   "id": "sfx28",
+   "q": 1435,
+   "arquivo": "pop.mp3",
+   "alinhar": "inicio",
+   "abaixo": 15,
+   "desc": "mo06: camisa entra"
+  },
+  {
+   "id": "sfx29",
+   "q": 1515,
+   "arquivo": "typing.mp3",
+   "alinhar": "inicio",
+   "abaixo": 19,
+   "desc": "mo06: digitação \"qual o próximo tema?\"",
+   "max_s": 0.95
+  },
+  {
+   "id": "sfx30",
+   "q": 1545,
+   "arquivo": "ping.mp3",
+   "alinhar": "inicio",
+   "abaixo": 18,
+   "desc": "mo06: coração estala",
+   "filtro": "asetrate=57600,aresample=48000"
+  },
+  {
+   "id": "sfx31",
+   "q": 1590,
+   "arquivo": "whoosh-cinematic.mp3",
+   "alinhar": "pico",
+   "abaixo": 12,
+   "desc": "mo07: listras sobem (assinatura)",
+   "max_s": 1.6
+  },
+  {
+   "id": "sfx32",
+   "q": 1638,
+   "arquivo": "impact-bass-1.mp3",
+   "alinhar": "inicio",
+   "abaixo": 11,
+   "desc": "mo07: mão GE preenche",
+   "max_s": 1.5
+  },
+  {
+   "id": "sfx33",
+   "q": 1650,
+   "arquivo": "key-press.mp3",
+   "alinhar": "inicio",
+   "abaixo": 16,
+   "desc": "mo07: VEM PRA MAIOR,"
+  },
+  {
+   "id": "sfx34",
+   "q": 1668,
+   "arquivo": "key-press.mp3",
+   "alinhar": "inicio",
+   "abaixo": 16,
+   "desc": "mo07: VEM PRA MELHOR,",
+   "filtro": "asetrate=43200,aresample=48000"
+  },
+  {
+   "id": "sfx35",
+   "q": 1686,
+   "arquivo": "click.mp3",
+   "alinhar": "inicio",
+   "abaixo": 16,
+   "desc": "mo07: VEM PRA GE!"
+  },
+  {
+   "id": "sfx36",
+   "q": 1690,
+   "arquivo": "sparkle.mp3",
+   "alinhar": "inicio",
+   "abaixo": 13,
+   "desc": "mo07: GE! estala e a logo pulsa"
+  }
+ ]
+}

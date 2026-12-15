@@ -1,0 +1,16 @@
+{
+  "name": "tendencia-esportiva-motion",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Animações do Reels Tendência Esportiva (GE) em Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548"
+  }
+}

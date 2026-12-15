@@ -1,0 +1,99 @@
+{
+ "nome": "ideias-sterling",
+ "voz": {
+  "modelo": "elevenlabs_v4",
+  "voice_id": "dc382508-c8bd-443c-8cb2-46e57b8d2e6f",
+  "nome": "Sterling"
+ },
+ "frases": [
+  "Essa ideia que você quase descartou",
+  "foi a que alguém precisa ver.",
+  "Tire do papel.",
+  "Faça a primeira versão,",
+  "mesmo que saia torta.",
+  "Alguém pode olhar para ela e pensar:",
+  "isso muda tudo."
+ ],
+ "cenas": {
+  "c1": {
+   "titulo": "Essa Ideia",
+   "linha2": "Você",
+   "etiqueta": "quase",
+   "palavra": "Descartou",
+   "legenda": [
+    "A ideia que você quase jogou fora",
+    "pode ser ",
+    "a que mais importa."
+   ],
+   "ancoras": {
+    "linha2": "você",
+    "etiqueta": "quase",
+    "palavra": "descartou"
+   }
+  },
+  "c2": {
+   "linha1": "foi a que",
+   "caixa": "Alguém",
+   "linha3": "precisa",
+   "caixa2": "ver.",
+   "ancoras": {
+    "linha1": "foi",
+    "caixa": "alguém",
+    "linha3": "precisa",
+    "caixa2": "ver"
+   }
+  },
+  "c3": {
+   "linha1": "tire do",
+   "palavra": "papel",
+   "legenda": [
+    "Ideia no papel é só uma promessa –",
+    "é tirando do papel que ela vira real."
+   ],
+   "ancoras": {
+    "linha1": "do",
+    "palavra": "papel"
+   }
+  },
+  "c4": {
+   "linha1": "faça a",
+   "linha2": "primeira versão"
+  },
+  "c5": {
+   "manuscrita": "mesmo que saia",
+   "palavra": "torta",
+   "legenda": [
+    "Feito é melhor que perfeito –",
+    "todo grande produto começou",
+    "como uma primeira versão torta"
+   ],
+   "ancoras": {
+    "manuscrita": "mesmo",
+    "palavra": "torta"
+   }
+  },
+  "c6": {
+   "palavras": "alguém pode olhar para ela e",
+   "palavra": "pensar",
+   "legenda": [
+    "Basta um olhar para acender",
+    "uma forma totalmente nova de pensar."
+   ],
+   "ancoras": {
+    "palavra": "pensar"
+   }
+  },
+  "c7": {
+   "linha1": "isso muda",
+   "palavra": "tudo",
+   "legenda": [
+    "Toda ideia que mudou o mundo",
+    "começou como uma primeira versão."
+   ],
+   "ancoras": {
+    "linha1": "isso",
+    "palavra": "tudo"
+   }
+  }
+ }
+}

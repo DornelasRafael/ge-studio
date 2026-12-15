@@ -1,0 +1,52 @@
+<template>
+  <style>
+    @font-face { font-family: "Montserrat Studio"; src: url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .lg-palavra { position: absolute; left: 0; top: 1373px; width: 1080px; text-align: center; overflow: visible; }
+    .lg-p { position: relative; display: inline-block; transform-origin: 50% 55%; font-family: "Montserrat Studio", sans-serif; font-weight: 900;
+      font-size: 80px; line-height: 1.2; white-space: nowrap; letter-spacing: 0.005em; }
+    .lg-c { color: #231314; -webkit-text-stroke: 16.0px #231314; }
+    .lg-f { position: absolute; left: 0; top: 0; color: #ffffff; }
+  </style>
+  <div id="root" data-composition-id="legenda" data-width="1080" data-height="1920" data-layout-allow-caption-zone>
+    <div id="lg-w0" class="clip lg-palavra" data-start="0.15" data-duration="0.35" data-track-index="0"><span class="lg-p"><span class="lg-c">Sabe</span><span class="lg-f">Sabe</span></span></div>
+    <div id="lg-w1" class="clip lg-palavra" data-start="0.5" data-duration="0.2" data-track-index="0"><span class="lg-p"><span class="lg-c">por</span><span class="lg-f">por</span></span></div>
+    <div id="lg-w2" class="clip lg-palavra" data-start="0.7" data-duration="0.6" data-track-index="0"><span class="lg-p"><span class="lg-c">quê?</span><span class="lg-f">quê?</span></span></div>
+    <div id="lg-w3" class="clip lg-palavra" data-start="1.3" data-duration="0.35" data-track-index="0"><span class="lg-p"><span class="lg-c">Ação,</span><span class="lg-f">Ação,</span></span></div>
+    <div id="lg-w4" class="clip lg-palavra" data-start="1.65" data-duration="0.5" data-track-index="0"><span class="lg-p"><span class="lg-c">coração,</span><span class="lg-f">coração,</span></span></div>
+    <div id="lg-w5" class="clip lg-palavra" data-start="2.15" data-duration="0.17" data-track-index="0"><span class="lg-p"><span class="lg-c">pé</span><span class="lg-f">pé</span></span></div>
+    <div id="lg-w6" class="clip lg-palavra" data-start="2.32" data-duration="0.13" data-track-index="0"><span class="lg-p"><span class="lg-c">de</span><span class="lg-f">de</span></span></div>
+    <div id="lg-w7" class="clip lg-palavra" data-start="2.45" data-duration="0.55" data-track-index="0"><span class="lg-p"><span class="lg-c">café!</span><span class="lg-f">café!</span></span></div>
+  </div>
+  <script>
+    (function () {
+      var T = [[0.15,0.5],[0.5,0.7],[0.7,1.3],[1.3,1.65],[1.65,2.15],[2.15,2.32],[2.32,2.45],[2.45,3]];
+      var MAXW = 820, BASE = 80, MIN = 44;
+      function montar() {
+        // mede uma vez (fonte já carregada) e encolhe as palavras que passam da largura máxima
+        // (mede no canvas: o clip pode estar escondido agora e devolver largura 0)
+        var g = document.createElement("canvas").getContext("2d");
+        g.font = '900 ' + BASE + 'px "Montserrat Studio"';
+        for (var i = 0; i < T.length; i++) {
+          var p = document.querySelector("#lg-w" + i + " .lg-p");
+          if (!p) continue;
+          var w = g.measureText(p.querySelector(".lg-f").textContent).width + 16.0;
+          if (w > MAXW) {
+            var s = Math.max(MIN, Math.floor(BASE * MAXW / w));
+            p.style.fontSize = s + "px";
+            p.querySelector(".lg-c").style.webkitTextStroke = (0.2 * s).toFixed(1) + "px #231314";
+          }
+        }
+        var tl = gsap.timeline({ paused: true });
+        for (var j = 0; j < T.length; j++) {
+          var el = "#lg-w" + j;
+          tl.fromTo(el + " .lg-p", { scale: 1.12 }, { scale: 1, duration: 0.08, ease: "none" }, T[j][0]);
+          tl.set(el, { opacity: 0 }, T[j][1]);
+        }
+        window.__timelines["legenda"] = tl;
+      }
+      var f = document.fonts && document.fonts.load ? document.fonts.load('900 80px "Montserrat Studio"') : Promise.resolve();
+      f.then(montar, montar);
+    })();
+  </script>
+</template>

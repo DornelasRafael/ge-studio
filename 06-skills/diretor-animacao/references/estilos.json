@@ -1,0 +1,751 @@
+{
+ "versao": "0.2 (15/12/2026)",
+ "escalas": "Notas de 0 a 5. formas/personalidade/tipos = quanto o estilo serve; tipos = tipo de video (curiosidades = curiosidade/explicacao; infantil; marca = video de marca/empresa, ex.: uniformes esportivos, camisas de pesca, Reels de Instagram); atencao = forca de retencao em Shorts/Reels; pronto = quanto o molde ja existe no estudio; custo = 5 barato, 1 caro. Valores iniciais tirados dos relatorios 01-12 de 03-pesquisa/estudos-animacao; calibrar com a retencao real dos videos publicados.",
+ "estilos": [
+  {
+   "id": "a-cartoon-3d",
+   "nome": "Cartoon 3D com nanquim (personagens 2D chapados num mundo 3D)",
+   "familia": "A",
+   "look": "Personagens-cartao 2D com contorno ameixa, iluminados pela cena; mundo 3D com linha de nanquim nas bordas, cores saturadas laranja x azul, sombra azul fria, sem preto puro, fundo desfocado; camera sempre viajando; legenda branca uma palavra por vez.",
+   "formas": {
+    "historia": 5,
+    "mecanismo": 4,
+    "transformacao": 4,
+    "evidencia": 2,
+    "lista": 2,
+    "afirmacao": 2,
+    "fluxo": 1,
+    "vitrine": 2
+   },
+   "personalidade": {
+    "preciso": 2,
+    "calmo_premium": 3,
+    "brincalhao_energico": 5,
+    "humano_caloroso": 4
+   },
+   "tipos": {
+    "curiosidades": 5,
+    "infantil": 3,
+    "marca": 2
+   },
+   "atencao": 5,
+   "gatilhos": [
+    "paradoxo falado no quadro 0",
+    "camera em movimento em ~96% dos quadros",
+    "troca de enquadramento a cada ~2 s",
+    "'Sabe por que?' com a luz virando azul-noite",
+    "fecho ironico na ultima palavra",
+    "silencio na piada"
+   ],
+   "pronto": 2,
+   "custo": 2,
+   "horas_primeiro": 6,
+   "horas_seguintes": 3,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    45,
+    78
+   ],
+   "motor": "HyperFrames + Three.js (codigo MIT do claude-animated-shorts portado)",
+   "executor": "moldes/a-cartoon-3d",
+   "regras": "references/estilos/a-cartoon-3d.md",
+   "fontes": [
+    "relatorios/01",
+    "relatorios/02",
+    "relatorios/04",
+    "relatorios/05"
+   ]
+  },
+  {
+   "id": "b-3d-processo",
+   "nome": "Explainer 3D low-poly de processo ('como e feito')",
+   "familia": "B+E",
+   "look": "Bonecos low-poly, maquinas e cenario por codigo; particulas mostram o fluxo (agua, graos, fumaca); legenda palavra a palavra; P&B no 'erro'.",
+   "formas": {
+    "mecanismo": 5,
+    "fluxo": 5,
+    "transformacao": 5,
+    "historia": 2,
+    "evidencia": 3,
+    "lista": 2,
+    "afirmacao": 2,
+    "vitrine": 3
+   },
+   "personalidade": {
+    "preciso": 5,
+    "calmo_premium": 3,
+    "brincalhao_energico": 3,
+    "humano_caloroso": 3
+   },
+   "tipos": {
+    "curiosidades": 5,
+    "infantil": 3,
+    "marca": 3
+   },
+   "atencao": 4,
+   "gatilhos": [
+    "algo se mexe em toda cena (densidade >= 2,5)",
+    "pergunta escrita aos 0,2 s",
+    "problema -> solucao",
+    "vista por dentro / corte"
+   ],
+   "pronto": 1,
+   "custo": 2,
+   "horas_primeiro": 7,
+   "horas_seguintes": 3,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    30,
+    120
+   ],
+   "motor": "HyperFrames + Three.js (escrever: o kit de referencia nao tem licenca)",
+   "executor": "a construir",
+   "regras": "references/catalogo.md#b-3d-processo",
+   "fontes": [
+    "relatorios/03"
+   ]
+  },
+  {
+   "id": "flat-world",
+   "nome": "Mundo chapado vetorial (estilo 'kurzgesagt')",
+   "familia": "E+C",
+   "look": "Formas chapadas com 1 gradiente e luz de borda; viagem de escala; personagens pequenos como referencia; sine.inOut e mola suave.",
+   "formas": {
+    "mecanismo": 5,
+    "transformacao": 4,
+    "evidencia": 4,
+    "afirmacao": 3,
+    "historia": 3,
+    "lista": 3,
+    "fluxo": 3,
+    "vitrine": 3
+   },
+   "personalidade": {
+    "preciso": 4,
+    "calmo_premium": 5,
+    "brincalhao_energico": 4,
+    "humano_caloroso": 4
+   },
+   "tipos": {
+    "curiosidades": 4,
+    "infantil": 4,
+    "marca": 3
+   },
+   "atencao": 3,
+   "gatilhos": [
+    "viagem de escala (do planeta a celula)",
+    "cores vivas",
+    "revelacao progressiva"
+   ],
+   "pronto": 3,
+   "custo": 4,
+   "horas_primeiro": 4,
+   "horas_seguintes": 2,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    30,
+    180
+   ],
+   "motor": "HyperFrames nativo (SVG/GSAP; linguagem do huashu-motion, MIT)",
+   "executor": "hyperframes + references/catalogo.md#flat-world",
+   "regras": "references/catalogo.md#flat-world",
+   "fontes": [
+    "relatorios/07"
+   ]
+  },
+  {
+   "id": "whiteboard",
+   "nome": "Desenho a mao / whiteboard",
+   "familia": "G",
+   "look": "Traco que se desenha na velocidade da caneta, boil a cada 2-3 quadros, 1-2 tintas, escrita ~0,5 s depois da frase.",
+   "formas": {
+    "mecanismo": 5,
+    "historia": 3,
+    "lista": 3,
+    "transformacao": 3,
+    "evidencia": 3,
+    "afirmacao": 3,
+    "fluxo": 3,
+    "vitrine": 1
+   },
+   "personalidade": {
+    "preciso": 3,
+    "calmo_premium": 3,
+    "brincalhao_energico": 3,
+    "humano_caloroso": 5
+   },
+   "tipos": {
+    "curiosidades": 3,
+    "infantil": 4,
+    "marca": 2
+   },
+   "atencao": 3,
+   "gatilhos": [
+    "desenho na palavra",
+    "cadeia de causas se formando"
+   ],
+   "pronto": 3,
+   "custo": 4,
+   "horas_primeiro": 4,
+   "horas_seguintes": 2,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    30,
+    180
+   ],
+   "motor": "HyperFrames nativo (SVG)",
+   "executor": "hyperframes + references/catalogo.md#whiteboard",
+   "regras": "references/catalogo.md#whiteboard",
+   "fontes": [
+    "relatorios/07",
+    "relatorios/10"
+   ]
+  },
+  {
+   "id": "motion-frases",
+   "nome": "Motion de frases (tipografia cinetica, molde motion-edit-yt)",
+   "familia": "D",
+   "look": "Frases com palavras-ancora, cenas medidas de uma referencia, ~15 s.",
+   "formas": {
+    "afirmacao": 5,
+    "lista": 4,
+    "evidencia": 3,
+    "historia": 2,
+    "mecanismo": 1,
+    "transformacao": 2,
+    "fluxo": 1,
+    "vitrine": 3
+   },
+   "personalidade": {
+    "preciso": 4,
+    "calmo_premium": 4,
+    "brincalhao_energico": 4,
+    "humano_caloroso": 3
+   },
+   "tipos": {
+    "curiosidades": 3,
+    "infantil": 1,
+    "marca": 5
+   },
+   "atencao": 3,
+   "gatilhos": [
+    "palavra piscando",
+    "cortes no ritmo da fala"
+   ],
+   "pronto": 5,
+   "custo": 5,
+   "horas_primeiro": 1,
+   "horas_seguintes": 1,
+   "passo_manual": true,
+   "pago": false,
+   "duracao_s": [
+    10,
+    20
+   ],
+   "motor": "HyperFrames (molde fixo)",
+   "executor": "motion-edit-yt",
+   "regras": "motion-edit-yt/SKILL.md",
+   "fontes": [
+    "ge-studio-ai"
+   ]
+  },
+  {
+   "id": "kinetic-type",
+   "nome": "Tipografia cinetica livre / poster editorial",
+   "familia": "D",
+   "look": "Tipo grande, troca de estilo a cada 2-3 s, grid suico ou poster.",
+   "formas": {
+    "afirmacao": 5,
+    "lista": 5,
+    "evidencia": 3,
+    "historia": 2,
+    "mecanismo": 1,
+    "transformacao": 3,
+    "fluxo": 2,
+    "vitrine": 3
+   },
+   "personalidade": {
+    "preciso": 5,
+    "calmo_premium": 4,
+    "brincalhao_energico": 4,
+    "humano_caloroso": 2
+   },
+   "tipos": {
+    "curiosidades": 3,
+    "infantil": 1,
+    "marca": 4
+   },
+   "atencao": 3,
+   "gatilhos": [
+    "slam de palavra",
+    "troca de estilo a cada 2-3 s"
+   ],
+   "pronto": 4,
+   "custo": 5,
+   "horas_primeiro": 2,
+   "horas_seguintes": 1,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    10,
+    60
+   ],
+   "motor": "HyperFrames + registry",
+   "executor": "hyperframes + hyperframes-registry",
+   "regras": "references/catalogo.md#kinetic-type",
+   "fontes": [
+    "relatorios/08",
+    "relatorios/09"
+   ]
+  },
+  {
+   "id": "data-story",
+   "nome": "Infografico / dados editoriais",
+   "familia": "E",
+   "look": "Numero que cresce, linha que se desenha, cartoes, diagrama que se ramifica.",
+   "formas": {
+    "evidencia": 5,
+    "lista": 4,
+    "fluxo": 4,
+    "mecanismo": 3,
+    "afirmacao": 3,
+    "transformacao": 3,
+    "historia": 1,
+    "vitrine": 2
+   },
+   "personalidade": {
+    "preciso": 5,
+    "calmo_premium": 4,
+    "brincalhao_energico": 2,
+    "humano_caloroso": 2
+   },
+   "tipos": {
+    "curiosidades": 4,
+    "infantil": 1,
+    "marca": 4
+   },
+   "atencao": 3,
+   "gatilhos": [
+    "numero grande subindo",
+    "comparacao do dia a dia para cada numero"
+   ],
+   "pronto": 4,
+   "custo": 5,
+   "horas_primeiro": 2,
+   "horas_seguintes": 1,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    15,
+    120
+   ],
+   "motor": "HyperFrames + registry (data-chart)",
+   "executor": "hyperframes + hyperframes-registry",
+   "regras": "references/catalogo.md#data-story",
+   "fontes": [
+    "relatorios/08",
+    "relatorios/09",
+    "relatorios/10"
+   ]
+  },
+  {
+   "id": "photo-led",
+   "nome": "Imagem animada com atmosfera (Ken Burns, parallax, particulas)",
+   "familia": "M",
+   "look": "Fotos/ilustracoes novas com zoom continuo, fumaca e luz pulsando, legenda grande.",
+   "formas": {
+    "historia": 4,
+    "transformacao": 3,
+    "afirmacao": 3,
+    "evidencia": 3,
+    "vitrine": 5,
+    "lista": 3,
+    "mecanismo": 2,
+    "fluxo": 1
+   },
+   "personalidade": {
+    "preciso": 2,
+    "calmo_premium": 5,
+    "brincalhao_energico": 3,
+    "humano_caloroso": 5
+   },
+   "tipos": {
+    "curiosidades": 4,
+    "infantil": 2,
+    "marca": 5
+   },
+   "atencao": 3,
+   "gatilhos": [
+    "o mundo real",
+    "zoom continuo + titulo em 1 s"
+   ],
+   "pronto": 4,
+   "custo": 4,
+   "horas_primeiro": 2,
+   "horas_seguintes": 1,
+   "passo_manual": true,
+   "pago": false,
+   "duracao_s": [
+    10,
+    90
+   ],
+   "motor": "HyperFrames + imagens do ChatGPT (ponte cine-studio-ai)",
+   "executor": "hyperframes + cine-studio-ai",
+   "regras": "references/catalogo.md#photo-led",
+   "fontes": [
+    "relatorios/07",
+    "relatorios/08",
+    "relatorios/09"
+   ]
+  },
+  {
+   "id": "colagem-editorial",
+   "nome": "Colagem editorial (estilo Vox) / recortes",
+   "familia": "F+E",
+   "look": "Prints, documentos e recortes reais com marca-texto, 'olhe esta linha'.",
+   "formas": {
+    "evidencia": 5,
+    "historia": 4,
+    "afirmacao": 3,
+    "lista": 3,
+    "mecanismo": 2,
+    "transformacao": 2,
+    "fluxo": 1,
+    "vitrine": 2
+   },
+   "personalidade": {
+    "preciso": 4,
+    "calmo_premium": 4,
+    "brincalhao_energico": 3,
+    "humano_caloroso": 4
+   },
+   "tipos": {
+    "curiosidades": 4,
+    "infantil": 1,
+    "marca": 2
+   },
+   "atencao": 4,
+   "gatilhos": [
+    "material real como prova",
+    "marca-texto na palavra"
+   ],
+   "pronto": 3,
+   "custo": 4,
+   "horas_primeiro": 4,
+   "horas_seguintes": 2,
+   "passo_manual": true,
+   "pago": false,
+   "duracao_s": [
+    30,
+    180
+   ],
+   "motor": "HyperFrames nativo",
+   "executor": "hyperframes + references/catalogo.md#colagem-editorial",
+   "regras": "references/catalogo.md#colagem-editorial",
+   "fontes": [
+    "relatorios/07",
+    "relatorios/09"
+   ]
+  },
+  {
+   "id": "papel-recortado",
+   "nome": "Papel recortado com personagem articulado",
+   "familia": "F+C",
+   "look": "Personagens e cenarios de papel com sombra, boil de stop-motion.",
+   "formas": {
+    "historia": 5,
+    "transformacao": 3,
+    "mecanismo": 2,
+    "lista": 2,
+    "afirmacao": 2,
+    "evidencia": 1,
+    "fluxo": 1,
+    "vitrine": 2
+   },
+   "personalidade": {
+    "preciso": 1,
+    "calmo_premium": 3,
+    "brincalhao_energico": 4,
+    "humano_caloroso": 5
+   },
+   "tipos": {
+    "curiosidades": 2,
+    "infantil": 5,
+    "marca": 2
+   },
+   "atencao": 4,
+   "gatilhos": [
+    "textura de papel e sombra real",
+    "stop-motion vivo"
+   ],
+   "pronto": 1,
+   "custo": 2,
+   "horas_primeiro": 10,
+   "horas_seguintes": 4,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    30,
+    180
+   ],
+   "motor": "HyperFrames canvas",
+   "executor": "a construir",
+   "regras": "references/catalogo.md#papel-recortado",
+   "fontes": [
+    "relatorios/07",
+    "relatorios/08",
+    "relatorios/09"
+   ]
+  },
+  {
+   "id": "ink-theater",
+   "nome": "Teatro de nanquim (mascote + engenhocas desenhadas)",
+   "familia": "G+E+C",
+   "look": "Traco vivo de nanquim, mascote e engenhoca absurda explicando a ideia.",
+   "formas": {
+    "mecanismo": 5,
+    "afirmacao": 4,
+    "historia": 3,
+    "lista": 3,
+    "transformacao": 3,
+    "evidencia": 2,
+    "fluxo": 3,
+    "vitrine": 2
+   },
+   "personalidade": {
+    "preciso": 3,
+    "calmo_premium": 3,
+    "brincalhao_energico": 5,
+    "humano_caloroso": 4
+   },
+   "tipos": {
+    "curiosidades": 4,
+    "infantil": 4,
+    "marca": 3
+   },
+   "atencao": 4,
+   "gatilhos": [
+    "engenhoca absurda",
+    "traco vivo"
+   ],
+   "pronto": 1,
+   "custo": 4,
+   "horas_primeiro": 6,
+   "horas_seguintes": 2,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    20,
+    120
+   ],
+   "motor": "HyperFrames (reescrever: referencia AGPL)",
+   "executor": "a construir",
+   "regras": "references/catalogo.md#ink-theater",
+   "fontes": [
+    "relatorios/10"
+   ]
+  },
+  {
+   "id": "cartoon-2d-longo",
+   "nome": "Cartoon 2D de storyboard (video longo 16:9)",
+   "familia": "C+E",
+   "look": "14 tipos de plano disparados pela palavra (contador, versus, tabela, mapa, polaroid), cenarios 2D, luz noir.",
+   "formas": {
+    "historia": 5,
+    "evidencia": 5,
+    "lista": 4,
+    "mecanismo": 3,
+    "transformacao": 3,
+    "afirmacao": 3,
+    "fluxo": 2,
+    "vitrine": 2
+   },
+   "personalidade": {
+    "preciso": 3,
+    "calmo_premium": 3,
+    "brincalhao_energico": 4,
+    "humano_caloroso": 4
+   },
+   "tipos": {
+    "curiosidades": 3,
+    "infantil": 2,
+    "marca": 2
+   },
+   "atencao": 4,
+   "gatilhos": [
+    "rotulo na palavra",
+    "contadores",
+    "re-hook a cada 60-90 s"
+   ],
+   "pronto": 1,
+   "custo": 3,
+   "horas_primeiro": 8,
+   "horas_seguintes": 3,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    180,
+    900
+   ],
+   "motor": "Python (skia) ou HyperFrames (reescrever: referencia sem licenca)",
+   "executor": "a construir",
+   "regras": "references/catalogo.md#cartoon-2d-longo",
+   "fontes": [
+    "relatorios/05"
+   ]
+  },
+  {
+   "id": "pixel-8bit",
+   "nome": "Pixel art / 8-bit",
+   "familia": "H",
+   "look": "Sprites quantizados a 8-12 fps, paleta curta, game.",
+   "formas": {
+    "historia": 3,
+    "lista": 3,
+    "afirmacao": 3,
+    "transformacao": 3,
+    "mecanismo": 2,
+    "evidencia": 2,
+    "fluxo": 2,
+    "vitrine": 3
+   },
+   "personalidade": {
+    "preciso": 2,
+    "calmo_premium": 1,
+    "brincalhao_energico": 5,
+    "humano_caloroso": 3
+   },
+   "tipos": {
+    "curiosidades": 2,
+    "infantil": 4,
+    "marca": 2
+   },
+   "atencao": 3,
+   "gatilhos": [
+    "nostalgia de jogo",
+    "sprite que pula"
+   ],
+   "pronto": 3,
+   "custo": 4,
+   "horas_primeiro": 3,
+   "horas_seguintes": 1,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    10,
+    90
+   ],
+   "motor": "HyperFrames (template 8-bit-orbit do open-design)",
+   "executor": "hyperframes + references/catalogo.md#pixel-8bit",
+   "regras": "references/catalogo.md#pixel-8bit",
+   "fontes": [
+    "relatorios/08"
+   ]
+  },
+  {
+   "id": "cgi-produto-neon",
+   "nome": "CGI de produto com neon (render 3D estilizado de componentes e circuitos)",
+   "familia": "B+K",
+   "look": "Objetos 3D com materiais met\u00e1licos e de pl\u00e1stico sob luz de est\u00fadio, fundo em degrad\u00ea roxo para verde-lim\u00e3o, a corrente desenhada como linha neon ciano que percorre o caminho real; c\u00e2mera sempre se movendo, profundidade de campo rasa, poucos cortes secos e transi\u00e7\u00f5es em chicote.",
+   "formas": {
+    "mecanismo": 5,
+    "fluxo": 5,
+    "transformacao": 5,
+    "evidencia": 3,
+    "historia": 2,
+    "lista": 2,
+    "afirmacao": 3,
+    "vitrine": 5
+   },
+   "personalidade": {
+    "preciso": 5,
+    "calmo_premium": 4,
+    "brincalhao_energico": 3,
+    "humano_caloroso": 1
+   },
+   "tipos": {
+    "curiosidades": 5,
+    "infantil": 2,
+    "marca": 4
+   },
+   "atencao": 5,
+   "gatilhos": [
+    "vista por dentro de um objeto do dia a dia",
+    "linha neon que mostra o caminho da energia",
+    "c\u00e2mera em \u00f3rbita e empurr\u00e3o",
+    "uma imagem nova a cada frase",
+    "gancho 'algo que quase ningu\u00e9m v\u00ea'"
+   ],
+   "pronto": 2,
+   "custo": 2,
+   "horas_primeiro": 6,
+   "horas_seguintes": 3,
+   "passo_manual": false,
+   "pago": false,
+   "duracao_s": [
+    20,
+    60
+   ],
+   "motor": "HyperFrames + three.js (reusa o hospedeiro do molde A: c\u00e2mera, bloom, legenda); modelos procedurais com materiais PBR. Fotorrealismo total exigiria Blender (fora do est\u00fadio)",
+   "executor": "moldes/a-cartoon-3d (hospedeiro) + objetos novos",
+   "regras": "references/catalogo.md#cgi-produto-neon",
+   "fontes": [
+    "an\u00e1lise do v\u00eddeo Curioseable (01/12/2026)",
+    "relatorios/02",
+    "relatorios/03"
+   ]
+  },
+  {
+   "id": "edicao-gravacao",
+   "nome": "Edicao de gravacao (talking head, cortes, legenda)",
+   "familia": "L",
+   "look": "Gravacao real com cortes no silencio, legenda fiel e motion preso as palavras.",
+   "formas": {
+    "afirmacao": 4,
+    "historia": 4,
+    "fluxo": 4,
+    "evidencia": 3,
+    "lista": 3,
+    "mecanismo": 2,
+    "transformacao": 2,
+    "vitrine": 3
+   },
+   "personalidade": {
+    "preciso": 3,
+    "calmo_premium": 3,
+    "brincalhao_energico": 3,
+    "humano_caloroso": 5
+   },
+   "tipos": {
+    "curiosidades": 1,
+    "infantil": 1,
+    "marca": 5
+   },
+   "atencao": 3,
+   "gatilhos": [
+    "rosto humano",
+    "jump cut"
+   ],
+   "pronto": 5,
+   "custo": 5,
+   "horas_primeiro": 1,
+   "horas_seguintes": 1,
+   "passo_manual": true,
+   "pago": false,
+   "duracao_s": [
+    10,
+    600
+   ],
+   "motor": "FFmpeg + HyperFrames",
+   "executor": "editar-video",
+   "regras": "editar-video/SKILL.md",
+   "fontes": [
+    "ge-studio-ai"
+   ]
+  }
+ ]
+}
